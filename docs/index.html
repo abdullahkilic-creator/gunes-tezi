@@ -442,6 +442,36 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
         <div class="grafik" id="gTest12"></div>
         <p style="color:var(--soluk);font-size:.86rem">Her nokta, o tarihten 12 ay önce yalnızca o güne kadarki veriyle yapılmış tahmindir; modeller Döngü 25'i hiç görmedi. LSTM'in 13 aylık düzleştirilmiş leke sayısına göre ortalama hatası 1 ay önceden 7,1, 12 ay önceden 10,9, 24 ay önceden 9,7. Aylık değerlerdeki ek dalgalanma Güneş'in dönüşünden gelir ve hiçbir modelle önceden bilinemez.</p>
       </div>
+      <div class="kutu" style="margin-bottom:22px">
+        <h3>Tahmin doğruluğu: yüzde kaç tuttu?</h3>
+        <div class="tablo"><table class="sarili">
+          <thead><tr><th>Ne tahmin edildi</th><th>Model</th><th class="sag">1 ay</th><th class="sag">6 ay</th><th class="sag">12 ay</th><th class="sag">24 ay</th></tr></thead>
+          <tbody>
+            <tr class="vurgu"><td>Düzleştirilmiş leke sayısı</td><td>LSTM (11B)</td><td class="sag veri">≈%93</td><td class="sag veri">≈%91</td><td class="sag veri">%89</td><td class="sag veri">≈%90</td></tr>
+            <tr><td>Düzleştirilmiş leke sayısı</td><td>Gradyan artırma (11C)</td><td class="sag veri">%92</td><td class="sag veri">%89</td><td class="sag veri">%88</td><td class="sag veri">%90</td></tr>
+            <tr><td>Düzleştirilmiş leke sayısı</td><td>Ölçekli döngü ortalaması</td><td class="sag veri">%84</td><td class="sag veri">%80</td><td class="sag veri">%76</td><td class="sag veri">%65</td></tr>
+            <tr><td>Düzleştirilmiş leke sayısı</td><td>"Bilinen son değer aynen sürer"</td><td class="sag veri">%78</td><td class="sag veri">%66</td><td class="sag veri">%55</td><td class="sag veri">%38</td></tr>
+            <tr><td>Aylık leke sayısı</td><td>LSTM (11B)</td><td class="sag veri">≈%85</td><td class="sag veri">≈%82</td><td class="sag veri">%82</td><td class="sag veri">≈%80</td></tr>
+            <tr><td>Önümüzdeki 12 ayın M+X toplamı</td><td>Leke tahmini × verim</td><td colspan="4" class="veri">%48 (son 12 ayı tekrarlamak: %45)</td></tr>
+            <tr><td>Önümüzdeki 12 ayın şiddetli fırtına günleri</td><td>Leke tahmini × verim</td><td colspan="4" class="veri">%31 (son 12 ayı tekrarlamak: %40)</td></tr>
+          </tbody>
+        </table></div>
+        <p style="color:var(--soluk);font-size:.86rem">Doğruluk = 100 × (1 − toplam mutlak hata / toplam gerçek değer), Döngü 25 sınavı (modeller bu döngüyü hiç görmedi). ≈: ufuk hatasının test dönemi ortalamasına (≈100) bölünmesiyle. <b>Yorum:</b> güneş döngüsünün kendisi 1–2 yıl önceden yaklaşık %90 doğrulukla tahmin edilebiliyor; patlama sayısı yalnızca kabaca, fırtına günleri ise neredeyse hiç tahmin edilemiyor. Bu, fırtınanın CME'nin yönü ve manyetik alanı gibi Güneş'ten önceden görülemeyen etkenlere bağlı olmasıyla (07. bölüm) tutarlı.</p>
+      </div>
+      <div class="kutu" style="margin-bottom:22px">
+        <h3>Döngü 25'in tepesi: resmî tahminlerle karşılaştırma</h3>
+        <div class="tablo"><table class="sarili">
+          <thead><tr><th>Kaynak</th><th>Tahmin tarihi</th><th class="sag">Öngörülen tepe</th><th>Öngörülen zaman</th><th class="sag">Tepe hatası</th></tr></thead>
+          <tbody>
+            <tr><td>NOAA/NASA Döngü 25 Tahmin Paneli</td><td class="veri">Ara 2019</td><td class="sag veri">115</td><td class="veri">Tem 2025</td><td class="sag veri">−%29 · 9 ay geç</td></tr>
+            <tr><td>NOAA güncellemesi</td><td class="veri">Eki 2023</td><td class="sag veri">137–173</td><td class="veri">Oca–Eki 2024</td><td class="sag veri">aralık doğru</td></tr>
+            <tr><td>Bu çalışma: geçmiş döngülerin ortalaması</td><td class="veri">Ara 2019</td><td class="sag veri">169</td><td class="veri">Ağu 2023</td><td class="sag veri">+%5 · 14 ay erken</td></tr>
+            <tr><td>Bu çalışma: topluluk (24 ay ufuk)</td><td class="veri">Eki 2023</td><td class="sag veri">136</td><td class="veri">Kas 2023</td><td class="sag veri">−%16 · 11 ay erken</td></tr>
+            <tr class="vurgu"><td><b>Gerçekleşen</b></td><td></td><td class="sag veri"><b>160,9</b></td><td class="veri"><b>Eki 2024</b></td><td></td></tr>
+          </tbody>
+        </table></div>
+        <p style="color:var(--soluk);font-size:.86rem">Dürüst not: 2019'daki +%5'lik isabet, Döngü 25'in geçmiş döngülerin ortalamasına yakın çıkmasından; aynı yöntem yükselişin ilk yıllarındaki yavaş başlangıca göre ölçeklenince tepeyi %30–47 düşük tahmin etti. Tepeyi tam doğru tahmin etmek hem panel hem bu çalışma için zor; güneş fiziğinde açık bir problem. Kaynaklar: <a href="https://www.arrl.org/news/noaa-nasa-panel-concurs-that-solar-cycle-25-will-peak-in-july-2025" target="_blank" rel="noopener">NOAA/NASA paneli</a>, <a href="https://www.spaceweather.gov/news/noaa-forecasts-quicker-stronger-peak-solar-activity" target="_blank" rel="noopener">NOAA 2023 güncellemesi</a>.</p>
+      </div>
       <div class="iki">
         <div class="kutu">
           <h3>12 ay önceden leke sayısı tahmininde beceri</h3>
