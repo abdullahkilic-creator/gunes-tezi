@@ -47,6 +47,7 @@ data/        tez_verisi.json: sitedeki tüm grafik ve sayıların kaynağı (07 
 | `10_guc_yasasi_ve_cme` | Güç yasası duyarlılığı (alt sınır, net/ham akı, uydu çiftleri); CME verisi (CDAW LASCO, Richardson–Cane ICME, DONKI) ile doğrulama, varış süresi, fırtına şiddetini açıklayan etkenler ve patlama–CME–fırtına zinciri |
 | `11_tahmin_modelleri` | S4: leke sayısı ve M+X tahmini; referanslar (geçen ay, döngü ortalaması) karşısında ARIMA, Prophet, LSTM ve topluluk; Döngü 25 üzerinde kayan başlangıçlı test, Diebold–Mariano |
 | `11b_en_iyi_tahmin` | En iyi tahmin: eğitim / doğrulama (Döngü 24) / test (Döngü 25) ayrımı; nedensel döngü evresi, gradyan artırma, ayarı doğrulamada seçilen LSTM, ağırlıkları doğrulamada bulunan topluluk, uyumlu %80 bant; 2026–2028 beklentisi |
+| `13_dst_ve_yarikure` | Geçici Dst'nin bağımsız Kp ile denetimi; döngüler arası fırtına sonuçlarının Kp (G2, G3) ile tekrarı; patlamaların kuzey–güney yarıküre asimetrisi, SILSO yarıküre leke sayısıyla karşılaştırma ve fırtına olasılığına etkisi |
 
 ## Çalıştırma
 
