@@ -149,7 +149,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
     <div class="meta">
       <span>Hazırlayan: <b>Tunahan İnci</b></span>
       <span>Başlangıç: <b>5 Kasım 2026</b></span>
-      <span>Son güncelleme: <b>5 Kasım 2026</b></span>
+      <span>Son güncelleme: <b>9 Aralık 2026</b></span>
       <span>Aşama: <b>Faz 4 devam ediyor · site yayında</b></span>
       <span>Site: <b><a href="index.html">tunahandv.github.io/gunes-tezi</a></b></span>
       <span>Kod: <b><a href="https://github.com/tunahandv/gunes-tezi">github.com/tunahandv/gunes-tezi</a></b></span>
@@ -303,6 +303,9 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
         <tr><td>04_kopru_tarama</td><td>GOES 8–15'in 1 dakikalık akı verisi kapsamını tarar, eski ve yeni uydular arasında daha güçlü bir köprü için çakışan dönemleri arar. İndirme yapmaz.</td><td><span class="mono">avg1m_kapsam.json</span></td><td><span class="pill p-done">Tamamlandı</span></td></tr>
         <tr><td>05_kopru_senaryolar</td><td>Yalnızca M sınıfıyla kalibrasyon duyarlılığı. GOES-10 ve GOES-14'ün 2009 çakışmasında dakika dakika köprü. Döngü 23 için dört senaryo.</td><td><span class="mono">05_kopru_1dk.png, 05_dongu23_senaryolar.csv</span></td><td><span class="pill p-done">Tamamlandı</span></td></tr>
         <tr><td>06_dunyaya_etki</td><td>S4 ile nihai flare listesi ve kesin döngü tablosu. S5: üst üste bindirilmiş olay analizi (Dst, Kp), konum etkisi, fırtına olasılığı, yıllık fırtınalar. S2 ön çalışma: gecikme analizi. 2003 ve 2024 vaka çalışmaları.</td><td><span class="mono">flare_final.parquet, 06_*.png, 06_*.csv</span></td><td><span class="pill p-done">Tamamlandı</span></td></tr>
+        <tr><td>07_web_verisi</td><td>Sitedeki tüm grafik ve sayıları tek bir veri dosyasına aktarır.</td><td><span class="mono">web/tez_verisi.json</span></td><td><span class="pill p-done">Tamamlandı</span></td></tr>
+        <tr><td>08_anlamlilik</td><td>Döngü oranları için blok bootstrap, gecikmeler için faz rastgeleleştirilmiş yapay seriler, fırtına olasılığı için 500 rastgele küme ve lojistik regresyon, konum için permütasyon testi.</td><td><span class="mono">08_*.csv, 08_anlamlilik.json</span></td><td><span class="pill p-done">Tamamlandı</span></td></tr>
+        <tr><td>09_tam_dongu_ve_siddet</td><td>Döngü 23'ü 1996–1999 ile tamamlar (GOES-8/9/10, OMNI2, GOES-9 katsayısı). Faz eşleşmeli ve tam döngü karşılaştırması (S4 ve S1). Patlama büyüklüğü ile fırtına şiddeti ilişkisi. Döngü bazında güç yasası. Her adımda veri kalitesi kontrolleri ve sürüm kaydı.</td><td><span class="mono">flare_final_1996.parquet, omni2_*_1996.parquet, 09_*.csv, 09_sonuclar.json, surum_kaydi_09.json</span></td><td><span class="pill p-next">Çalıştırılacak</span></td></tr>
       </tbody>
     </table></div>
   </section>
@@ -622,6 +625,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
       <div class="entry"><time datetime="2026-11-05">05.11.2026</time><div class="t"><p><b>Veri çekme başladı: 01_veri_cekme defteri hazırlandı.</b></p><p class="src">Tunahan'ın kararı.</p></div></div>
       <div class="entry"><time datetime="2026-11-05">05.11.2026</time><div class="t"><p><b>Ana flare listesi, ölçek düzeltmesi yapılmış NCEI bilimsel kalite flare özetleri olacak. HEK listesi ön analiz ve karşılaştırma için.</b></p><p class="src">Öneri. Onay bekleniyor.</p></div></div>
       <div class="entry"><time datetime="2026-11-05">05.11.2026</time><div class="t"><p><b>01 defteri çalıştırıldı, tüm veriler Drive'a indi. Döngü maksimumları kesinleşti: 2001-11, 2014-04, 2024-10.</b></p><p class="src">Sonuç. Defter sürüm 1.2'ye güncellendi (değişken çakışması ve uyarılar düzeltildi).</p></div></div>
+      <div class="entry"><time datetime="2026-12-09">09.12.2026</time><div class="t"><p><b>09 defteri hazırlandı: Döngü 23 1996–1999 ile tamamlanıyor (GOES-8/9/10, OMNI2), GOES-9 katsayısı çözülüyor, faz eşleşmeli karşılaştırma (her döngünün ilk 73 ayı), patlama büyüklüğü–fırtına şiddeti testi (K3 ikinci yarı), döngü bazında güç yasası (S3). 14 otomatik veri kalitesi kontrolü; sahte veriyle uçtan uca denendi, bilinen katsayıları ve üssü geri buldu.</b></p><p class="src">Sonuç.</p></div></div>
       <div class="entry"><time datetime="2026-11-10">10.11.2026</time><div class="t"><p><b>İlke: çekilen tüm veriler kusursuz olmalı. CME verisi (hız, Dünya'ya varış süresi) ayrı bir veri seti olarak eklenecek. "Sorunlar ve çözümler" tablosu açıldı.</b></p><p class="src">Tunahan'ın kararı.</p></div></div>
       <div class="entry"><time datetime="2026-11-10">10.11.2026</time><div class="t"><p><b>08 sonuçları: D25/D24 farkı anlamlı değil (p = 0,089), K2 yeniden yazıldı. D23 leke başına hem patlamada (p = 0,0008) hem uydudan bağımsız şiddetli fırtına verisinde (p = 0,005) öne çıkıyor. Fırtına olasılığı artışı ve doz–yanıt güçlü anlamlı; konum etkisi yok. Sitedeki iddialar buna göre düzeltildi.</b></p><p class="src">Sonuç.</p></div></div>
       <div class="entry"><time datetime="2026-11-10">10.11.2026</time><div class="t"><p><b>Danışman konuyu onayladı. Tezin sonunda net bir sonuca varılmasını istedi; sonuç veri biriktikçe seçilecek. "Sonuç adayları" bölümü açıldı.</b></p><p class="src">Danışman kararı, Tunahan'ın aktarımı.</p></div></div>
@@ -717,6 +721,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
     </div>
     <ol class="qs">
       <li><s>Hocaya sunum.</s> Tamamlandı: konu onaylandı, sonunda net bir sonuç istendi.</li>
+      <li><b>09 defteri hazır (09.12.2026).</b> Çalıştırılıp sonuçları sonuç adaylarına işlenecek; ardından CME verisi (10).</li>
       <li><b>Anlamlılık testleri (08) tamamlandı.</b> Sonuç adayları güncellendi. Sırada: K3'ün ikinci yarısı için akı–fırtına şiddeti testi ve S3.</li>
       <li style="display:none"> Döngü oranları için blok bootstrap, gecikmeler için faz rastgeleleştirilmiş yapay seriler, fırtına olasılığı için 500 rastgele küme ve lojistik regresyon, konum için permütasyon testi.</li>
       <li><b>S3 güç yasası (09 defteri).</b> Arka planı çıkarılmış pik akılarla maksimum olabilirlik üssü, döngü bazında; eşik seçimine duyarlılık; Hudson ve ark. (1,97) ile karşılaştırma.</li>
