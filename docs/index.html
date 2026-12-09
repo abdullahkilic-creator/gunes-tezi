@@ -216,16 +216,28 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
       <div class="bolum-bas">
         <span class="etiket">01 · Araştırma sorusu</span>
         <h2>Güneş aktivitesi nasıl değişiyor ve bu değişim Dünya'ya nasıl yansıyor?</h2>
-        <p>Güneş yaklaşık 11 yıllık döngülerle sakinleşip hareketleniyor. Tez, 2000–2025 arasındaki üç döngüyü (23, 24, 25) güneş lekeleri, X-ışını patlamaları ve Dünya'daki jeomanyetik fırtınalar üzerinden karşılaştırıyor.</p>
+        <p>Güneş yaklaşık 11 yıllık döngülerle sakinleşip hareketleniyor. Tez, 1996–2025 arasındaki üç döngüyü (23, 24, 25) güneş lekeleri, X-ışını patlamaları, koronal kütle atımları ve Dünya'daki jeomanyetik fırtınalar üzerinden karşılaştırıyor.</p>
+      </div>
+      <div class="ana-sonuc" style="margin:0 0 22px">
+        <span class="etiket">Tezin amacı</span>
+        <p>Üç güneş döngüsünü homojen, uydu farklarından arındırılmış verilerle karşılaştırmak; hangi döngünün leke başına daha patlayıcı ve Dünya için daha etkili olduğunu belirlemek; bir patlamanın fırtınaya dönüşmesini ve fırtınanın şiddetini neyin belirlediğini ortaya koymak. Tahmin (S4), bulunan örüntülerin gelecek ayları öngörmeye yetip yetmediğini sınayan tamamlayıcı bir sorudur.</p>
       </div>
       <div class="sorular">
         <div class="soru"><span class="no">S1</span><h3>Döngüler arası fark</h3><p>Patlama sayısı ve şiddeti döngüden döngüye nasıl değişiyor?</p></div>
         <div class="soru"><span class="no">S2</span><h3>İlişki ve gecikme</h3><p>Leke sayısıyla patlamalar ve fırtınalar arasında zaman gecikmesi var mı?</p></div>
         <div class="soru"><span class="no">S3</span><h3>Şiddet dağılımı</h3><p>Patlama büyüklükleri güç yasasına uyuyor mu?</p></div>
-        <div class="soru"><span class="no">S4</span><h3>Modelleme</h3><p>SARIMA, Prophet ve LSTM basit referans modelleri geçebiliyor mu?</p></div>
+        <div class="soru"><span class="no">S4</span><h3>Modelleme</h3><p>ARIMA, Prophet ve LSTM basit referans modelleri geçebiliyor mu? 2026–2027 için leke, patlama ve fırtına beklentisi.</p></div>
         <div class="soru dunya"><span class="no">S5</span><h3>Dünya'ya etki</h3><p>Büyük patlamalardan sonra fırtına olasılığı ne kadar artıyor?</p></div>
       </div>
-      <p class="metin" style="margin-top:18px;color:var(--silik);font-size:.86rem">Bu sitede S1, S2 (ön çalışma) ve S5'in sonuçları var. S3 ve S4 sıradaki aşamada.</p>
+      <p class="metin" style="margin-top:18px;color:var(--silik);font-size:.86rem">S1, S2, S3 ve S5'in sonuçları bu sitede. S4 (tahmin) çalıştırılıyor.</p>
+      <div class="kutu" style="margin-top:18px">
+        <h3>Planlanan ek analizler</h3>
+        <ul class="sinir">
+          <li><b>Dst'nin son yıllarının doğrulanması.</b> 2021 sonrası Dst değerleri henüz geçici; Döngü 25 fırtına sonuçları SYM-H indeksiyle sınanacak.</li>
+          <li><b>Güneş parçacık fırtınaları (SEP).</b> Patlamaların ikinci Dünya etkisi olan yüksek enerjili proton olayları (NOAA listesi); patlama → CME → proton zinciri döngülere göre.</li>
+          <li><b>Kuzey–güney yarıküre farkı.</b> Patlamaların Güneş'in hangi yarısında yoğunlaştığı ve bunun döngüden döngüye değişimi.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -434,6 +446,8 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
         <div class="kutu">
           <h3>Sıradaki adımlar</h3>
           <ul class="sinir">
+            <li>Dst doğrulaması (SYM-H), güneş parçacık fırtınaları (SEP) ve yarıküre farkı analizleri.</li>
+            
             <li>S4: SARIMA, Prophet ve LSTM ile Döngü 25'in kalanının tahmini; zamana göre ayrılmış test, basit referans modellerle karşılaştırma.</li>
             <li>DONKI sunucusu açıldığında 3B CME hızlarıyla izdüşüm etkisinin ölçülmesi.</li>
             <li>Döngü 25 bitince D25 / D24 karşılaştırmasının tam döngüyle tekrarı.</li>
