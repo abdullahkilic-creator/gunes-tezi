@@ -122,7 +122,22 @@ tr.vurgu td{background:color-mix(in srgb,var(--gunes) 10%,transparent)}
 .rozet{display:inline-block;font-family:var(--f-veri);font-size:.74rem;padding:1px 7px;border-radius:99px;border:1px solid currentColor}
 
 /* Sonuç */
-.sonuclar{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.cb{display:grid;gap:9px}
+.cb .sat{display:grid;grid-template-columns:minmax(0,12.5rem) minmax(0,1fr) 3.6rem;gap:10px;align-items:center;font-size:.86rem}
+.cb .ad{color:var(--soluk);line-height:1.25}
+.cb .iz{position:relative;height:14px;background:var(--panel2);border-radius:4px}
+.cb .iz b{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+.cb .iz s{position:absolute;top:-3px;bottom:-3px;border-left:1.5px solid var(--metin);border-right:1.5px solid var(--metin);opacity:.55;text-decoration:none}
+.cb .dg{text-align:right}
+.cb .grup{font-family:var(--f-veri);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--silik);margin-top:6px}
+.sayilar{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:18px}
+.sayilar div{background:var(--panel);border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px;display:grid;gap:4px}
+.sayilar b{font-family:var(--f-baslik);font-size:1.6rem;color:var(--gunes)}
+.sayilar span{font-size:.82rem;color:var(--soluk)}
+.ana-sonuc{margin-top:22px;border:1px solid var(--gunes);border-radius:12px;padding:18px 20px;background:color-mix(in srgb,var(--gunes) 7%,var(--panel));display:grid;gap:8px}
+.ana-sonuc p{font-size:1.04rem;line-height:1.55}
+@media (max-width:560px){.cb .sat{grid-template-columns:minmax(0,1fr) 3.2rem}.cb .ad{grid-column:1/-1}}
+.sonuclar{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
 .sinir{display:grid;gap:8px;padding-left:1.1em;margin:0;color:#c9d0e2}
 .defterler{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 22px;font-size:.88rem}
 .defterler div{display:flex;gap:10px}
@@ -162,6 +177,7 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
       <li><a href="#gunes">Güneş</a></li>
       <li><a href="#dunya">Dünya'ya etki</a></li>
       <li><a href="#vaka">Vakalar</a></li>
+      <li><a href="#cme">CME</a></li>
       <li><a href="#sonuc">Sonuç</a></li>
       <li><a href="#yontem">Yöntem</a></li>
       <li><a href="proje-defteri.html">Proje defteri</a></li>
@@ -352,30 +368,75 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
     </div>
   </section>
 
+  <section class="bolum" id="cme">
+    <div class="kas">
+      <div class="bolum-bas">
+        <span class="etiket">07 · Koronal kütle atımları (K3)</span>
+        <h2>Fırtınaya dönüşmeyi CME'nin yönü, şiddeti Dünya'ya ulaşan manyetik alan belirliyor</h2>
+        <p>Üç bağımsız katalog eklendi: SOHO/LASCO CDAW (43.559 CME, 1996–2026), Richardson ve Cane'in Dünya'ya ulaşan CME listesi (644 olay) ve OMNI2 güneş rüzgârı ölçümleri. Kataloglar birbirine ve bilinen olaylara karşı doğrulandı; 26 otomatik kontrolün tamamı geçti.</p>
+      </div>
+      <div class="iki">
+        <div class="kutu">
+          <h3>Şiddetli fırtına olasılığı, ≥M1 patlamadan sonra</h3>
+          <div class="cb">
+<div class="sat"><span class="ad">CME yok</span><span class="iz"><b style="width:24.0%;background:var(--silik)"></b><s style="left:17.1%;width:17.1%"></s></span><span class="dg veri">%8,4</span></div>
+<div class="sat"><span class="ad">CME var, halo değil</span><span class="iz"><b style="width:23.4%;background:var(--silik)"></b><s style="left:17.1%;width:14.3%"></s></span><span class="dg veri">%8,2</span></div>
+<div class="sat"><span class="ad">CME var, halo (Dünya'ya yönelik)</span><span class="iz"><b style="width:69.4%;background:var(--aurora)"></b><s style="left:54.3%;width:34.3%"></s></span><span class="dg veri">%24,3</span></div>
+          </div>
+          <p style="color:var(--soluk);font-size:.86rem">1.283 bağımsız patlama, 12–96 saat içinde Dst ≤ −100 nT. Çizgiler %95 güven aralığı. Dünya'ya yönelmeyen bir CME, CME'siz bir patlamadan daha tehlikeli değil.</p>
+        </div>
+        <div class="kutu">
+          <h3>Fırtına şiddetinin ne kadarını açıklıyor?</h3>
+          <div class="cb">
+<div class="grup">Güneş'te ölçülen</div>
+<div class="sat"><span class="ad">Patlama akısı (09)</span><span class="iz"><b style="width:9.1%;background:var(--gunes)"></b></span><span class="dg veri">%6,4</span></div>
+<div class="sat"><span class="ad">Halo CME mi</span><span class="iz"><b style="width:5.0%;background:var(--gunes)"></b></span><span class="dg veri">%3,5</span></div>
+<div class="sat"><span class="ad">CME hızı (LASCO)</span><span class="iz"><b style="width:12.0%;background:var(--gunes)"></b></span><span class="dg veri">%8,4</span></div>
+<div class="grup">Dünya'nın önünde ölçülen</div>
+<div class="sat"><span class="ad">Manyetik alan B</span><span class="iz"><b style="width:19.3%;background:var(--dst)"></b></span><span class="dg veri">%13,5</span></div>
+<div class="sat"><span class="ad">ICME hızı</span><span class="iz"><b style="width:22.9%;background:var(--dst)"></b></span><span class="dg veri">%16,0</span></div>
+<div class="sat"><span class="ad">V·Bs (güney yönlü alan × hız)</span><span class="iz"><b style="width:85.9%;background:var(--aurora)"></b></span><span class="dg veri">%60,1</span></div>
+          </div>
+          <p style="color:var(--soluk);font-size:.86rem">257 Dünya'ya ulaşmış CME, en düşük Dst. 10 katlı çapraz doğrulamalı R² (örneklem dışı açıklanan varyans). Patlama akısı satırı 09'daki fırtına izleyen 465 patlamadan.</p>
+        </div>
+      </div>
+      <div class="sayilar">
+        <div><b class="veri">%62 → %87</b><span>CME eşlik oranı: M1–M5'ten X sınıfına</span></div>
+        <div><b class="veri">12 sa</b><span>CME hızından varış süresi tahmin hatası (sabit hız varsayımıyla 30 sa)</span></div>
+        <div><b class="veri">0,15</b><span>Varış hızının CME hızına eğimi: hızlı CME'ler yolda yavaşlıyor</span></div>
+        <div><b class="veri">%96</b><span>Dünya'ya ulaşan CME'lerin LASCO kataloğunda bulunma oranı</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="bolum" id="sonuc">
     <div class="kas">
       <div class="bolum-bas">
-        <span class="etiket">07 · Sonuç</span>
+        <span class="etiket">08 · Sonuç</span>
         <h2>Bulgular, sınırlar ve sıradaki adımlar</h2>
       </div>
       <div class="sonuclar" id="sonuclar"></div>
+      <div class="ana-sonuc">
+        <span class="etiket">Ana sonuç</span>
+        <p>Döngü 23 leke başına Döngü 24 ve 25'ten daha fazla şiddetli fırtına üretti ve büyük patlamaların payı en yüksek döngüydü. Bir patlamanın fırtınaya dönüşmesini CME'nin Dünya'ya yönelmesi belirliyor: halo CME ile gelen patlamalardan sonra şiddetli fırtına olasılığı %24, diğerlerinde %8. Fırtınanın şiddetini ise Dünya'ya ulaşan güney yönlü manyetik alan belirliyor (açıklanan varyans %60); Güneş'te ölçülebilen patlama büyüklüğü (%6) ve CME hızı (%8) şiddetin ancak küçük bir kısmını açıklıyor.</p>
+      </div>
       <div class="iki" style="margin-top:30px">
         <div class="kutu">
           <h3>Sınırlılıklar</h3>
           <ul class="sinir">
             <li>Eski ve yeni uydular tek bir kısa dönemle (2009 sonbaharı, 12 gün, 176 dakika) bağlanıyor. Döngü 23 karşılaştırması bu yüzden aralık olarak verildi.</li>
-            <li>Döngü 23'ün yükseliş evresi (1996–1999) pencerede yok; Döngü 25 henüz bitmedi.</li>
-            <li>Fırtınaları asıl üreten koronal kütle atımları; bu aşamada patlama onların göstergesi olarak kullanıldı.</li>
+            <li>Döngü 25 henüz bitmedi; elimizdeki kısmı yükseliş ve maksimum evresi. Döngüler bu yüzden ayrıca ilk 73 ayları üzerinden karşılaştırıldı. Sitedeki zaman serisi grafikleri 2000–2025'i gösteriyor; 1996–1999 eklenmiş sonuçlar 09 ve 10 defterlerinden.</li>
+            <li>LASCO CME hızları gökyüzü düzlemine izdüşüm. 2010 sonrası için NASA DONKI 3B hızları planlanmıştı, ancak veri sunucusuna erişilemedi.</li>
+            <li>Güç yasası üssünde D23 − D24 farkı altı ölçüm seçiminin hepsinde aynı yönde, ama yalnızca birinde anlamlı. D23 − D25 farkı beşinde anlamlı.</li>
             <li>Döngü 25 / Döngü 24 farkı (1,40) kalibrasyona karşı sağlam, ama güven aralığı geniş (0,86–2,10) ve fark anlamlı değil (p = 0,09). Döngü 25 bitince yeniden test edilecek.</li>
           </ul>
         </div>
         <div class="kutu">
           <h3>Sıradaki adımlar</h3>
           <ul class="sinir">
-            <li>S2: gecikme ve korelasyonların blok bootstrap ile anlamlılık testi.</li>
-            <li>S3: döngü bazında güç yasası üssü, arka plan çıkarılmış akılarla.</li>
-            <li>S4: SARIMA, Prophet ve LSTM; zamana göre ayrılmış test, basit referans modellerle karşılaştırma.</li>
-            <li>SOHO/LASCO CME kataloğunun eklenmesi; S5'te patlama yerine CME ile analiz.</li>
+            <li>S4: SARIMA, Prophet ve LSTM ile Döngü 25'in kalanının tahmini; zamana göre ayrılmış test, basit referans modellerle karşılaştırma.</li>
+            <li>DONKI sunucusu açıldığında 3B CME hızlarıyla izdüşüm etkisinin ölçülmesi.</li>
+            <li>Döngü 25 bitince D25 / D24 karşılaştırmasının tam döngüyle tekrarı.</li>
           </ul>
         </div>
       </div>
@@ -385,7 +446,7 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
   <section class="bolum" id="yontem">
     <div class="kas">
       <div class="bolum-bas">
-        <span class="etiket">08 · Yöntem ve tekrarlanabilirlik</span>
+        <span class="etiket">09 · Yöntem ve tekrarlanabilirlik</span>
         <h2>Her sayı bir defterden geliyor</h2>
         <p>Analiz sıralı Google Colab defterleriyle yapıldı. Bu sitedeki tüm grafik ve sayılar 07 numaralı defterin ürettiği tek bir veri dosyasından okunuyor.</p>
       </div>
@@ -397,6 +458,9 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
         <div><span class="veri">05</span><span>Köprü testi, M sınıfı duyarlılık, Döngü 23 senaryoları</span></div>
         <div><span class="veri">06</span><span>Nihai liste (S4), Dünya'ya etki, gecikme, vaka çalışmaları</span></div>
         <div><span class="veri">07</span><span>Web sitesi verisi</span></div>
+        <div><span class="veri">08</span><span>Anlamlılık: blok bootstrap, faz rastgeleleştirme, rastgele küme ve permütasyon testleri</span></div>
+        <div><span class="veri">09</span><span>Tam Döngü 23 (1996–), faz eşleşmeli karşılaştırma, fırtına şiddeti, güç yasası</span></div>
+        <div><span class="veri">10</span><span>Güç yasası duyarlılığı; CME katalogları, varış süresi, fırtına şiddeti, patlama–CME–fırtına zinciri</span></div>
       </div>
       <div class="kutu" style="margin-top:24px">
         <h3>Kaynaklar</h3>
@@ -404,6 +468,8 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
           <li>SILSO, Belçika Kraliyet Gözlemevi. Güneş lekesi sayısı, sürüm 2.0. <a href="https://www.sidc.be/SILSO/" target="_blank" rel="noopener">sidc.be/SILSO</a></li>
           <li>NASA SPDF OMNI2 saatlik veri seti (Dst, Kp). <a href="https://spdf.gsfc.nasa.gov/" target="_blank" rel="noopener">spdf.gsfc.nasa.gov</a></li>
           <li>NOAA NCEI, GOES XRS bilimsel kalite flare özetleri (GOES 8–19). <a href="https://www.ncei.noaa.gov/products/goes-r-extreme-ultraviolet-xray-irradiance" target="_blank" rel="noopener">ncei.noaa.gov</a></li>
+          <li>Yashiro, S., Gopalswamy, N. ve ark. SOHO/LASCO CME kataloğu, CDAW Veri Merkezi. <a href="https://cdaw.gsfc.nasa.gov/CME_list/" target="_blank" rel="noopener">cdaw.gsfc.nasa.gov</a></li>
+          <li>Richardson, I. G. ve Cane, H. V. Near-Earth interplanetary coronal mass ejections since January 1996 (23.07.2026 sürümü). <a href="https://izw1.caltech.edu/ACE/ASC/DATA/level3/icmetable2.htm" target="_blank" rel="noopener">izw1.caltech.edu</a></li>
           <li>Hudson, H. S., Cliver, E. W., White, S. M., Machol, J. ve ark. (2023). The greatest GOES soft X-ray flares: Saturation and recalibration over two Hale cycles. <a href="https://arxiv.org/abs/2310.11457" target="_blank" rel="noopener">arXiv:2310.11457</a></li>
         </ul>
       </div>
@@ -791,9 +857,10 @@ vakaSec('2003');
   const ff = V.en_buyuk_firtinalar[0];
   const k = [
     ['Veri', 'Homojenleştirme sonucu değiştiriyor', `Ham listeyle Döngü 25 / 24 oranı ${tr(T.asama[2]['HEK /1000SN'] / T.asama[1]['HEK /1000SN'], 2)}, düzeltilmiş listeyle ${tr(d[2] / d[1], 2)}. Ölçek farkı ve uydu kalibrasyonu literatürle uyumlu.`, R.gunes],
-    ['Güneş ve Dünya', 'Döngü 23 leke başına hem daha çok patlama hem daha çok şiddetli fırtına üretti', `1000 leke başına M+X: ${tr(d[0], 0)} / ${tr(d[1], 0)} / ${tr(d[2], 0)}; D23/D24 = 1,51 (p < 0,001). Uydu kalibrasyonundan bağımsız olan Dst verisinde de D23 leke başına yaklaşık 2 kat şiddetli fırtına günü üretti (p = 0,005). D24 ile D25 arasındaki fark anlamlı değil.`, R.gunes],
+    ['Güneş ve Dünya', 'Döngü 23 leke başına hem daha çok patlama hem daha çok şiddetli fırtına üretti', `1000 leke başına M+X: ${tr(d[0], 0)} / ${tr(d[1], 0)} / ${tr(d[2], 0)}; Tam Döngü 23 (1996–2008) ile D23/D24 = 1,40 (p = 0,006); bu oran uydu kalibrasyonuna bağlı. Kalibrasyondan bağımsız Dst verisinde, her döngünün ilk 73 ayı karşılaştırıldığında D23 leke başına 2,8 kat şiddetli fırtına günü üretti (p = 0,0002). Patlama büyüklüğü dağılımı da D23'te en düz (güç yasası üssü 2,02).`, R.gunes],
     ['Dünya', 'Büyük patlama, fırtına olasılığını artırıyor', `X sonrası şiddetli fırtına olasılığı rastgeleye göre ${tr(x['Kat'], 1)} kat (500 rastgele kümenin hiçbiri ulaşamadı, p < 0,002). Lojistik regresyon: akı 10 kat artınca şiddetli fırtına odds\'u 3,4 katına çıkıyor (z = 6,7).`, R.aurora],
-    ['Dünya', 'Ama fırtınanın büyüklüğünü patlama belirlemiyor', `En güçlü fırtınanın (${ff.gun}, Dst ${ff.dst} nT) öncesindeki en büyük patlama ${ff.kaynak_sinif}. Kayıtlı en büyük patlamanın ardından Dst yalnızca ${tr(V.en_buyuk_patlamalar.find(p => p.t.startsWith('2003-11-04'))?.dst)} nT.`, R.aurora]
+    ['Dünya', 'Ama fırtınanın büyüklüğünü patlama belirlemiyor', `En güçlü fırtınanın (${ff.gun}, Dst ${ff.dst} nT) öncesindeki en büyük patlama ${ff.kaynak_sinif}. Kayıtlı en büyük patlamanın ardından Dst yalnızca ${tr(V.en_buyuk_patlamalar.find(p => p.t.startsWith('2003-11-04'))?.dst)} nT. Patlama akısı fırtına şiddetinin yalnızca %6\'sını açıklıyor.`, R.aurora],
+    ['CME', 'Belirleyici olan CME\'nin yönü ve taşıdığı manyetik alan', `Halo CME ile gelen patlamadan sonra şiddetli fırtına olasılığı %24, diğerlerinde %8. Dünya\'ya ulaşan 257 CME\'de şiddetin %60\'ını güney yönlü manyetik alan (V·Bs) açıklıyor; CME hızı %8.`, R.aurora]
   ];
   document.getElementById('sonuclar').innerHTML = k.map(([e, b, p, c]) => `<div class="kutu" style="border-top:3px solid ${c}"><span class="etiket">${e}</span><h3>${b}</h3><p style="color:var(--soluk);font-size:.9rem">${p}</p></div>`).join('');
   document.getElementById('altBilgi').textContent = `Tunahan İnci · Lisans tezi · Veri dosyası üretimi: ${V.meta.uretim} · Dönem: ${V.meta.donem}`;
