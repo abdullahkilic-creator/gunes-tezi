@@ -118,6 +118,8 @@ table{border-collapse:collapse;width:100%;font-size:.86rem}
 th,td{padding:8px 10px;border-bottom:1px solid var(--cizgi);text-align:left;white-space:nowrap}
 th{font-family:var(--f-veri);font-weight:500;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--soluk)}
 td.sag,th.sag{text-align:right}
+table.sarili td{white-space:normal;vertical-align:top}
+table.sarili td.veri,table.sarili td.sag{white-space:nowrap}
 tr.vurgu td{background:color-mix(in srgb,var(--gunes) 10%,transparent)}
 .rozet{display:inline-block;font-family:var(--f-veri);font-size:.74rem;padding:1px 7px;border-radius:99px;border:1px solid currentColor}
 
@@ -178,6 +180,7 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
       <li><a href="#dunya">Dünya'ya etki</a></li>
       <li><a href="#vaka">Vakalar</a></li>
       <li><a href="#cme">CME</a></li>
+      <li><a href="#tahmin">Tahmin</a></li>
       <li><a href="#sonuc">Sonuç</a></li>
       <li><a href="#yontem">Yöntem</a></li>
       <li><a href="proje-defteri.html">Proje defteri</a></li>
@@ -229,7 +232,7 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
         <div class="soru"><span class="no">S4</span><h3>Modelleme</h3><p>ARIMA, Prophet ve LSTM basit referans modelleri geçebiliyor mu? 2026–2027 için leke, patlama ve fırtına beklentisi.</p></div>
         <div class="soru dunya"><span class="no">S5</span><h3>Dünya'ya etki</h3><p>Büyük patlamalardan sonra fırtına olasılığı ne kadar artıyor?</p></div>
       </div>
-      <p class="metin" style="margin-top:18px;color:var(--silik);font-size:.86rem">S1, S2, S3 ve S5'in sonuçları bu sitede. S4 (tahmin) çalıştırılıyor.</p>
+      <p class="metin" style="margin-top:18px;color:var(--silik);font-size:.86rem">Beş sorunun sonuçları bu sitede.</p>
       <div class="kutu" style="margin-top:18px">
         <h3>Planlanan ek analizler</h3>
         <ul class="sinir">
@@ -421,10 +424,70 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
     </div>
   </section>
 
+  <section class="bolum" id="tahmin">
+    <div class="kas">
+      <div class="bolum-bas">
+        <span class="etiket">08 · Tahmin ve risk takvimi (S4)</span>
+        <h2>Önümüzdeki iki yıl: Döngü 25 sönüyor, ama risk bitmiyor</h2>
+        <p>Modeller 1850–2019 verisiyle kuruldu ve hiç görmedikleri Döngü 25 üzerinde sınandı: her aydan 1, 6, 12 ve 24 ay ileriye tahmin yapıldı, gerçekte olanla karşılaştırıldı. Beceri skoru, "geçen ay ne olduysa o olur" tahminine göre hatanın ne kadar azaldığını gösterir (0 = fark yok, 1 = hatasız).</p>
+      </div>
+      <div class="iki">
+        <div class="kutu">
+          <h3>12 ay önceden leke sayısı tahmininde beceri</h3>
+          <div class="cb">
+<div class="sat"><span class="ad">LSTM</span><span class="iz"><b style="width:72.4%;background:var(--aurora)"></b></span><span class="dg veri">+0,58</span></div>
+<div class="sat"><span class="ad">ARIMA</span><span class="iz"><b style="width:60.2%;background:var(--dst)"></b></span><span class="dg veri">+0,48</span></div>
+<div class="sat"><span class="ad">Topluluk</span><span class="iz"><b style="width:54.0%;background:var(--dst)"></b></span><span class="dg veri">+0,43</span></div>
+<div class="sat"><span class="ad">Ölçekli döngü ortalaması</span><span class="iz"><b style="width:46.8%;background:var(--gunes)"></b></span><span class="dg veri">+0,37</span></div>
+<div class="sat"><span class="ad">Döngü ortalaması</span><span class="iz"><b style="width:29.9%;background:var(--gunes)"></b></span><span class="dg veri">+0,24</span></div>
+<div class="sat"><span class="ad">Prophet</span><span class="iz"><b style="width:0.0%;background:var(--silik)"></b></span><span class="dg veri">-0,24</span></div>
+          </div>
+          <p style="color:var(--soluk);font-size:.86rem">72 tahmin. LSTM her iki basit referansı da anlamlı biçimde geçiyor; ARIMA yalnızca "geçen ay" tahminini (Diebold–Mariano). 1 ay önceden "geçen ay" tahminini yalnızca ARIMA geçebiliyor (beceri 0,15). Prophet'in sabit 11 yıllık periyodu güçlü Döngü 25'i sistematik olarak düşük tahmin etti.</p>
+        </div>
+        <div class="kutu">
+          <h3>Risk takvimi: beklenen sayılar</h3>
+          <div class="tablo"><table class="sarili">
+            <thead><tr><th>Yıl</th><th class="sag">Ort. leke</th><th class="sag">M+X</th><th class="sag">Fırtına günü<br>Dst ≤ −50</th><th class="sag">Şiddetli<br>Dst ≤ −100</th></tr></thead>
+            <tbody>
+<tr><td>2026<br><small style="color:var(--silik)">10 ay gözlem + 2 ay tahmin</small></td><td class="sag veri">78,3</td><td class="sag veri">223</td><td class="sag veri">30</td><td class="sag veri">5,8</td></tr>
+<tr class="vurgu"><td>2027<br><small style="color:var(--silik)">tahmin · leke %80: 42–98</small></td><td class="sag veri">51,1</td><td class="sag veri">118</td><td class="sag veri">20</td><td class="sag veri">3,8</td></tr>
+<tr><td>2028<br><small style="color:var(--silik)">Ocak–Ekim tahmini</small></td><td class="sag veri">33,2</td><td class="sag veri">52</td><td class="sag veri">11</td><td class="sag veri">2,1</td></tr>
+            </tbody>
+          </table></div>
+          <p style="color:var(--soluk);font-size:.86rem">Leke tahmini: dört modelin topluluğu; aralık, modelin test dönemindeki gerçek hatalarından. Patlama sayısı Poisson regresyonuyla leke tahmininden; fırtına günü Döngü 25'in leke başına fırtına oranının sürdüğü varsayımıyla. <b>Bunlar olasılık ve beklenti; tek tek olayların tarihi tahmin edilemez.</b></p>
+        </div>
+      </div>
+      <div class="iki" style="margin-top:22px">
+        <div class="kutu">
+          <h3>Bu ne anlama geliyor?</h3>
+          <ul class="sinir">
+            <li>Aktivite azalıyor: 2027'de beklenen M+X patlama sayısı (118) 2026'nın (223) yaklaşık yarısı, şiddetli fırtına günü 5,8'den 3,8'e iniyor.</li>
+            <li><b>Ama en büyük olaylar sönüş evresinde de oluyor.</b> Ekim–Kasım 2003 Cadılar Bayramı fırtınaları Döngü 23'ün, Eylül 2017'deki X9,3 patlaması ve şiddetli fırtına Döngü 24'ün sönüş evresindeydi. "Maksimum geçti, tehlike bitti" düşüncesi yanlış.</li>
+            <li>Analizimize göre bir patlamanın fırtınaya dönüşmesini CME'nin Dünya'ya yönelmesi belirliyor. Bu yüzden asıl uyarı patlama anında değil, Dünya'ya yönelik (halo) bir CME görüldüğünde verilir; fırtına genellikle 1–3 gün sonra gelir.</li>
+          </ul>
+        </div>
+        <div class="kutu">
+          <h3>Kimi etkiler, ne yapılabilir?</h3>
+          <div class="tablo"><table class="sarili">
+            <thead><tr><th>Etkilenen</th><th>Olası etki</th><th>Önlem</th></tr></thead>
+            <tbody>
+              <tr><td>GPS, navigasyon, hassas tarım</td><td>Konum sapması, kesinti</td><td>Fırtına uyarısında kritik işleri ertelemek, yedek yöntem</td></tr>
+              <tr><td>Kısa dalga telsiz, havacılık</td><td>İletişim kesintisi, kutup rotalarında radyasyon</td><td>Frekans ve rota değişikliği</td></tr>
+              <tr><td>Uydular</td><td>Arıza, yörünge alçalması</td><td>Koruma modu, manevra planı</td></tr>
+              <tr><td>Elektrik şebekesi</td><td>En kötü senaryoda yaygın ve uzun kesinti</td><td>Şebeke tarafında yük yönetimi; bireysel olarak genel afet hazırlığı (elektriksiz birkaç gün)</td></tr>
+              <tr><td>Bireyler</td><td>Yerde doğrudan sağlık tehlikesi yok</td><td>Resmî uyarıları takip etmek</td></tr>
+            </tbody>
+          </table></div>
+          <p style="color:var(--soluk);font-size:.86rem">Resmî uyarı kaynakları: <a href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">NOAA Uzay Havası Tahmin Merkezi</a> ve <a href="https://swe.ssa.esa.int/" target="_blank" rel="noopener">ESA Uzay Havası Hizmeti</a>. 10 yıllık görünüm, uç olay olasılıkları ve Döngü 26 senaryoları hazırlanıyor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="bolum" id="sonuc">
     <div class="kas">
       <div class="bolum-bas">
-        <span class="etiket">08 · Sonuç</span>
+        <span class="etiket">09 · Sonuç</span>
         <h2>Bulgular, sınırlar ve sıradaki adımlar</h2>
       </div>
       <div class="sonuclar" id="sonuclar"></div>
@@ -448,7 +511,7 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
           <ul class="sinir">
             <li>Dst doğrulaması (SYM-H), güneş parçacık fırtınaları (SEP) ve yarıküre farkı analizleri.</li>
             
-            <li>S4: SARIMA, Prophet ve LSTM ile Döngü 25'in kalanının tahmini; zamana göre ayrılmış test, basit referans modellerle karşılaştırma.</li>
+            <li>10 yıllık olasılıksal görünüm: uç olay olasılıkları ve Döngü 26 senaryoları.</li>
             <li>DONKI sunucusu açıldığında 3B CME hızlarıyla izdüşüm etkisinin ölçülmesi.</li>
             <li>Döngü 25 bitince D25 / D24 karşılaştırmasının tam döngüyle tekrarı.</li>
           </ul>
@@ -460,7 +523,7 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
   <section class="bolum" id="yontem">
     <div class="kas">
       <div class="bolum-bas">
-        <span class="etiket">09 · Yöntem ve tekrarlanabilirlik</span>
+        <span class="etiket">10 · Yöntem ve tekrarlanabilirlik</span>
         <h2>Her sayı bir defterden geliyor</h2>
         <p>Analiz sıralı Google Colab defterleriyle yapıldı. Bu sitedeki tüm grafik ve sayılar 07 numaralı defterin ürettiği tek bir veri dosyasından okunuyor.</p>
       </div>
@@ -474,6 +537,7 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
         <div><span class="veri">07</span><span>Web sitesi verisi</span></div>
         <div><span class="veri">08</span><span>Anlamlılık: blok bootstrap, faz rastgeleleştirme, rastgele küme ve permütasyon testleri</span></div>
         <div><span class="veri">09</span><span>Tam Döngü 23 (1996–), faz eşleşmeli karşılaştırma, fırtına şiddeti, güç yasası</span></div>
+        <div><span class="veri">11</span><span>Tahmin: ARIMA, Prophet, LSTM ve referanslar; Döngü 25 üzerinde kayan başlangıçlı test; 2026–2028 beklentileri</span></div>
         <div><span class="veri">10</span><span>Güç yasası duyarlılığı; CME katalogları, varış süresi, fırtına şiddeti, patlama–CME–fırtına zinciri</span></div>
       </div>
       <div class="kutu" style="margin-top:24px">
