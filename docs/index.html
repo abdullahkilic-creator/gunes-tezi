@@ -505,7 +505,7 @@ body.sunum section.bolum,body.sunum header.sahne{scroll-snap-align:start}
       <div class="kutu" style="margin-bottom:22px">
         <h3>Leke sayısı: gözlem ve 10 yıllık görünüm</h3>
         <div class="grafik" id="gOnYil"></div>
-        <p style="color:var(--soluk);font-size:.86rem">Beyaz: gözlenen (13 aylık düzleştirilmiş). Turuncu bant: 5000 geleceğin %10–90 aralığı, kalın çizgi medyanı. Kesikli çizgiler: zayıf, ortalama ve güçlü Döngü 26 (geçmiş döngü tepelerinin %25, %50, %75'lik dilimleri: 142, 178, 214). Döngü 25'in minimumu en olası 2030/12 (2030 başı – 2031 sonbaharı).</p>
+        <p style="color:var(--soluk);font-size:.86rem">İnce gri: aylık gözlenen leke sayısı. Beyaz: 13 aylık düzleştirilmiş; bir ayın düzleştirilmiş değeri için 6 ay sonrasının verisi gerektiğinden son 6 ayda yoktur. Turuncu bant: 5000 geleceğin %10–90 aralığı, kalın çizgi medyanı. Kesikli çizgiler: zayıf, ortalama ve güçlü Döngü 26 (geçmiş döngü tepelerinin %25, %50, %75'lik dilimleri: 142, 178, 214). Döngü 25'in minimumu en olası 2030/12 (2030 başı – 2031 sonbaharı).</p>
       </div>
       <div class="kutu" style="margin-bottom:22px">
           <h3>Yıl yıl beklenti ve olasılıklar</h3>
@@ -1270,6 +1270,8 @@ addEventListener('scroll', () => { if (!sayac.hidden) sayac.textContent = `${sim
     x: {min: 2008, max: 2037, fmt: v => String(v)}, y: {min: 0, max: 240, baslik: 'Leke sayısı'},
     ciz(svg, X, Y) {
       E('path', {d: bant(xs.map((x, i) => [x, Rk.yol_p10[i]]), xs.map((x, i) => [x, Rk.yol_p90[i]]), X, Y), fill: R.gunes, opacity: .2}, svg);
+      const Tg = JSON.parse(document.getElementById('tahminJson').textContent).gozlenen;
+      E('path', {d: yol(Tg.map(r => [yt(r[0]), r[1]]), X, Y), stroke: R.soluk, 'stroke-width': 1, fill: 'none', opacity: .8}, svg);
       E('path', {d: yol(Rk.gozlenen_duz.map(r => [yt(r[0]), r[1]]), X, Y), stroke: R.metin, 'stroke-width': 2.4, fill: 'none'}, svg);
       [['zayıf', R.silik], ['ortalama', R.soluk], ['güçlü', R.cX]].forEach(([k, c]) =>
         E('path', {d: yol(xs.map((x, i) => [x, Rk.senaryo[k][i]]), X, Y), stroke: c, 'stroke-width': 1.3, 'stroke-dasharray': '5 4', fill: 'none'}, svg));
