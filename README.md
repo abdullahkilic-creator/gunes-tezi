@@ -51,6 +51,7 @@ data/        tez_verisi.json: sitedeki tüm grafik ve sayıların kaynağı (07 
 | `12_on_yillik_gorunum` | 2027–2036 olasılıksal görünüm: 5000 Monte Carlo geleceği (11B tahmini + Döngü 25 sönüşü + Döngü 26 başlangıç ve genlik belirsizliği), döngüden döngüye verim farkı, yıllık beklenen M+X, X, şiddetli fırtına günü, proton olayı ve nadir olayların (≥X10, Dst ≤ −250, ≥1000 pfu) olasılıkları; zayıf / ortalama / güçlü Döngü 26 senaryoları |
 | `13_dst_ve_yarikure` | Geçici Dst'nin bağımsız Kp ile denetimi; döngüler arası fırtına sonuçlarının Kp (G2, G3) ile tekrarı; patlamaların kuzey–güney yarıküre asimetrisi, SILSO yarıküre leke sayısıyla karşılaştırma ve fırtına olasılığına etkisi |
 | `14_sep` | Güneş proton olayları (NOAA listesi, 1976–): döngülere göre 1000 leke başına oran (D21–D25), patlama sınıfı, CME ve kaynak boylamına göre SEP olasılığı, lojistik regresyon, proton akısını belirleyen etkenler |
+| `15_sep_ve_konum` | Proton olaylarını GOES/OMNI2 proton akısından 1996–2025 için çıkarma ve NOAA listesiyle doğrulama; eksik patlama konumlarını NOAA bölge numarası ve diferansiyel dönüşle tamamlama; D25 dahil döngü karşılaştırması, yarıküre asimetrisi ve batı/doğu–SEP |
 
 ## Çalıştırma
 

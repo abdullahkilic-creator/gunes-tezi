@@ -1,10 +1,5 @@
-<!doctype html>
-<html lang="tr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="author" content="Tunahan İnci">
 <title>Güneş Aktivitesi Tezi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -137,8 +132,6 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 }
 @media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth} }
 </style>
-</head>
-<body>
 
 <div class="wrap">
   <header class="hero">
@@ -150,7 +143,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
       <span>Başlangıç: <b>5 Kasım 2026</b></span>
       <span>Son güncelleme: <b>9 Aralık 2026</b></span>
       <span>Aşama: <b>Faz 4 devam ediyor · site yayında</b></span>
-      <span>Site: <b><a href="index.html">tunahandv.github.io/gunes-tezi</a></b></span>
+      <span>Site: <b><a href="https://tunahandv.github.io/gunes-tezi/">tunahandv.github.io/gunes-tezi</a></b></span>
       <span>Kod: <b><a href="https://github.com/tunahandv/gunes-tezi">github.com/tunahandv/gunes-tezi</a></b></span>
       <span>Ortam: <b>Google Colab</b></span>
     </div>
@@ -485,7 +478,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
     <div class="sec-head">
       <span class="eyebrow">Hoca sunumu</span>
       <h2>Konuşma akışı ve olası sorular</h2>
-      <p class="lede"><a href="index.html">Tez sitesi</a> ("Güneş Döngüleri 23–25") sunum sırasıyla kuruldu. Sağ üstteki <b>Sunum modu</b> düğmesiyle tam ekran açılır, ← → tuşlarıyla bölümler arasında geçilir. Toplam 10–12 dakika.</p>
+      <p class="lede">Tez sitesi ("Güneş Döngüleri 23–25") sunum sırasıyla kuruldu. Sağ üstteki <b>Sunum modu</b> düğmesiyle tam ekran açılır, ← → tuşlarıyla bölümler arasında geçilir. Toplam 10–12 dakika.</p>
     </div>
     <div class="road">
       <div class="ph"><span class="n">1</span><div class="t"><h3>Açılış sahnesi · 1 dk</h3><p>Kaydırıcıyı 2003'e getir. "Bu yıl 33 X patlaması oldu. En büyüğü 4 Kasım'da batı kenarından çıktı; ardından Dst yalnızca −29 nT." Sonra 2024'e geç. Tezin sorusu: Güneş'teki aktivite Dünya'ya nasıl yansıyor?</p></div></div>
@@ -737,9 +730,12 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
       <li><b>Anlamlılık testleri (08) tamamlandı.</b> Sonuç adayları güncellendi. Sırada: K3'ün ikinci yarısı için akı–fırtına şiddeti testi ve S3.</li>
       <li style="display:none"> Döngü oranları için blok bootstrap, gecikmeler için faz rastgeleleştirilmiş yapay seriler, fırtına olasılığı için 500 rastgele küme ve lojistik regresyon, konum için permütasyon testi.</li>
       <li><b>S3 güç yasası (09 defteri).</b> Arka planı çıkarılmış pik akılarla maksimum olabilirlik üssü, döngü bazında; eşik seçimine duyarlılık; Hudson ve ark. (1,97) ile karşılaştırma.</li>
+      <li><b>11C sonuçları (09.12.2026, 4/4 kontrol).</b> Düzleştirilmiş lekede doğruluk (1/6/12/24 ay): gradyan artırma %92/89/88/90, LSTM %92/88/87/86, topluluk %93/89/87/80; referanslar ölçekli döngü ort. %84/80/76/65, bilinen son değer %78/66/55/38. Düzleştirilmiş hedefle eğitmek 11B LSTM'i (düzleştirilmişe göre MAE 7,1/9,4/10,9/9,7 ≈ %93/91/89/90) geçmedi; en iyi sonuç 11B LSTM. Bant D24'te kurulduğu için uzun ufukta dar: kapsama %77/76/67/11. Tepe: NOAA/NASA paneli −29%, 9 ay geç; NOAA 2023 aralığı doğru; geçmiş döngü ortalaması (Ara 2019) 169, +5% (şans: D25 ortalamaya yakın), yükselişe ölçeklenince −30…−47%, tepe zamanı hep 14 ay erken; topluluk (Eki 2023) 136, −16%. 12 aylık toplamlar: M+X %48 (naif %45), şiddetli fırtına günü %31 (naif %40). Sonuç: döngü ~%90 tahmin edilebilir, patlama sayısı kabaca, fırtınalar neredeyse hiç (K3 ile tutarlı). Sitede 'Tahmin doğruluğu' ve 'resmî tahminlerle karşılaştırma' kutuları.</li>
+      <li><b>11C hazırlandı (09.12.2026).</b> Doğruluk yüzdesi (11B LSTM, 12 ay önceden): düzleştirilmiş lekede %89, aylık değerde %82. 11C: hedef düzleştirilmiş seri (aynı eğitim/doğrulama/test ayrımı, tahmin anında bilinen son düzleştirilmiş değer 6 ay öncesinin), doğruluk %, D25 tepesinin NOAA/NASA paneli (Ara 2019: 115, Tem 2025; gerçek 160,9, Eki 2024) ve NOAA Eki 2023 güncellemesi (137–173, Oca–Eki 2024) ile karşılaştırılması, M+X ve fırtına günlerinde 12 aylık toplam doğruluğu, site_dogruluk.json. Sitedeki 10 yıl grafiğine aylık gözlem çizgisi eklendi (düzleştirilmiş serinin son 6 ayı hesaplanamaz).</li>
       <li><b>12 1.1 tamamlandı (09.12.2026, 8/8 kontrol) ve siteye eklendi.</b> Sönüş evresinde bant artık gerçekçi (2029 leke %10–90: 6–30). Yıllık P(≥X10+): 2027 %40, 2030 %13, 2035 %77; P(süper fırtına Dst ≤ −250): 2027 %22, 2030 %6, 2034–2035 %51; 10 yılda en az bir: X10+ %100, süper fırtına %94, ≥1000 pfu %100. Sitede yeni '09 · Önümüzdeki 10 yıl' bölümü (etkileşimli grafik: gözlem, 5000 geleceğin %10–90 bandı, medyan, üç D26 senaryosu; yıl yıl tablo; yorum). 13 ve 14'ün bulguları 'Ek analizler (tamamlandı)' kutusunda; defter listesine 12–14 eklendi. Analiz aşaması tamamlandı; sırada tez yazımı.</li>
       <li><b>12 1.0 sonuçları (09.12.2026, 6/6 kontrol).</b> D25 minimumu medyan 2030-12; D26 genlik senaryoları 142 / 178 / 214. 1000 leke başına: M+X D23 301, D24 216, D25 303; şiddetli fırtına günü 10,2 / 5,4 / 6,2; nadir olaylar 1996–2025: ≥X10 (NCEI ölçeği) 21, Dst ≤ −250 10 olay, ≥1000 pfu 42 (1976–2017). Yıllık P(≥X10): 2027 %40, 2030 %12, 2034–2035 %77; P(süper fırtına): 2027 %23, 2030 %7, 2035 %52; 10 yılda en az bir süper fırtına %95. Hata: 24. aydan sonra sönüş eğrisi belirsizliksizdi (2029 %10–90 = 17–17) ve 2028-11'de sıçrama vardı; 1.1'de 24. aydaki sapma oransal olarak sürüyor, iki yeni kontrol (bant > 0, sıçrama < 25). Not: ≥X10 NCEI bilimsel ölçeğinde (eski operasyonel ölçekte ≈ ≥X7); halka sunarken belirtilmeli.</li>
       <li><b>12 hazırlandı (09.12.2026): 2027–2036 olasılıksal görünüm.</b> 5000 Monte Carlo geleceği: ilk 24 ay 11B tahmini ve bandı (√SN ölçeğinde), sonra D10–D24 ortalama döngü biçimiyle D25 sönüşü (11B'ye ölçekli); D26 başlangıcı = 2019-12 + geçmiş döngü uzunluklarından biri, genliği D10–D25 genliklerinden biri. Olay oranları her gelecekte D23/D24/D25'ten (SEP'te D21–D24) biri; nadir olaylar (≥X10, Dst ≤ −250 süper fırtına 72 saat kümelemeyle, ≥1000 pfu) toplam oran + Gamma belirsizliği. Çıktı: yıllık medyan ve %10–90, 'en az bir' olasılıkları, zayıf/ortalama/güçlü senaryolar, site_risk.json.</li>
+      <li><b>15 hazırlandı (09.12.2026): proton olaylarını 2025'e uzatma ve eksik konumlar.</b> A: OMNI2 saatlik dosyalarındaki GOES >10 MeV proton akısından (46. sütun) ≥10 pfu olayları 1996–2025 için çıkarılıyor (12 saatten kısa düşüşler birleştiriliyor); 1996–2017'de NOAA listesine karşı doğrulanıyor (bulunan olay oranı, ters yön, tepe akısı ρ). NOAA listesindeki tekrar eden başlangıç tekilleştiriliyor. B: konumu olmayan ≥M1 patlamalara aynı NOAA bölgesindeki (≤7 gün) konumlu patlamadan enlem ve diferansiyel dönüşle ilerletilmiş boylam atanıyor; yöntem bilinen konumlar üzerinde kendisi hariç tutularak sınanıyor. C: D23/D24/D25 proton olayı oranı (D25 ilk kez), genişlemiş verilerle yarıküre asimetrisi ve batı/doğu–SEP. Yeni indirme yok. 7 kontrol; sahte veriyle uçtan uca denendi.</li>
       <li><b>14 sonuçları (09.12.2026).</b> NOAA listesi (SDAC kopyası) 1976-04 → 2017-09'da bitiyor: 262 olay; bilinen olaylar doğru; aynı başlangıç zamanına sahip en az bir çift var (sonraki sürümde tekilleştirilecek). D25 kapsanmıyor. B: 1000 leke başına olay D23'te en yüksek (≥10 pfu 7,45; D24 6,12; ≥100 pfu 3,52 / 2,20; ≥1000 pfu 1,39 / 0,94) ama fark anlamlı değil (p 0,16–0,57). C (1996–2017, 942 bağımsız ≥M1): SEP olasılığı M1–M5 %3,7, M5–X1 %11,1, ≥X1 %29,8; CME yok %3,5, halo olmayan CME %5,0, halo CME %34,6; doğu %6,0, batı %17,3. Lojistik (n 235): CME hızı (10 kat hız başına olasılık oranı 57, p 0,001), batı (5,3×, p 0,002), halo (3,6×, p 0,024) anlamlı; patlama akısı CME bilinince anlamsız (p 0,38). D: proton akısı büyüklüğü patlama akısı (ρ 0,35) ve CME hızıyla (ρ 0,36) eşit ölçüde ilişkili; kaynakların %66'sı batıda (medyan W30). Sonuç: K3 proton olaylarında da geçerli; Earth'e etkiyi CME'nin hızı ve yönü belirliyor. 2017 sonrası için liste GOES-16/18 SGPS proton verisinden türetilebilir (açık iş).</li>
       <li><b>14 hazırlandı (09.12.2026): güneş proton olayları.</b> Kaynak: NOAA "Solar Proton Events Affecting the Earth Environment" listesi (umbra.nascom.nasa.gov/SEP, 1976–); NASA sunucusu olduğu için Colab'den erişilemezse tarayıcıyla indirilir. Kontroller: ≥200 olay, akı ≥ 10 pfu, maksimum zamanı tutarlılığı, bilinen olaylar (19.10.1989 40000 pfu, 28.10.2003 29500 pfu), tekrar yok. Analiz: 1000 leke başına olay (S1/S2/S3, D21–D25, tam döngü ve ilk 73 ay), bağımsız ≥M1 patlamalarda SEP olasılığı (sınıf, CME, doğu/batı, döngü), lojistik regresyon, proton akısı ile patlama akısı ve CME hızı. Not: ≥M1 listesinde NOAA bölge numarası (ar_noaanum) var; 13-C'deki eksik konumlar bununla tamamlanabilir.</li>
       <li><b>13 1.1 (09.12.2026): konum sorununun kaynağı bulundu.</b> ≥M1 patlamaların 3.516'sında hpc_x = 0, hpc_y ≠ 0: HEK'te konumu olmayan SWPC kayıtları disk merkezi (N00W00) olarak yazılmış; enlem tam 0° çıkıyor. 1.253'ünde konum hiç yok. Ayıklanınca 2000 sonrası patlamaların yalnızca %35'inin konumu kalıyor; |enlem| medyanı 13–15° (doğru). Bu alt kümede patlama asimetrisi D23 −0,08 (p 0,005), D24 −0,19, D25 −0,25 (güney ağırlıklı); leke asimetrisi D23 −0,06, D24 +0,04, D25 −0,08; yıllık ilişki ρ 0,37 (p 0,13); yarıkürenin şiddetli fırtına olasılığına etkisi yok (kuzey %12,8, güney %11,9). Karar: C ikincil bulgu, '%35 alt küme' uyarısıyla; konumlar ileride NOAA bölge konumlarından tamamlanabilir.</li>
@@ -774,6 +770,3 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 
   <footer>Proje defteri. Her çalışma oturumundan sonra güncellenir.</footer>
 </div>
-
-</body>
-</html>
