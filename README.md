@@ -44,6 +44,7 @@ data/        tez_verisi.json: sitedeki tüm grafik ve sayıların kaynağı (07 
 | `07_web_verisi` | Site için `tez_verisi.json` dosyasının üretilmesi |
 | `08_anlamlilik` | Blok bootstrap, faz rastgeleleştirilmiş yapay seriler, rastgele küme ve permütasyon testleri |
 | `09_tam_dongu_ve_siddet` | Döngü 23'ün 1996–1999 ile tamamlanması, faz eşleşmeli karşılaştırma, patlama büyüklüğü–fırtına şiddeti, döngü bazında güç yasası; veri kalitesi kontrolleri |
+| `10_guc_yasasi_ve_cme` | Güç yasası duyarlılığı (alt sınır, net/ham akı, uydu çiftleri); CME verisi (CDAW LASCO, Richardson–Cane ICME, DONKI) ile doğrulama, varış süresi, fırtına şiddetini açıklayan etkenler ve patlama–CME–fırtına zinciri |
 
 ## Çalıştırma
 

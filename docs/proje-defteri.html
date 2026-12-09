@@ -140,7 +140,6 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 </head>
 <body>
 
-
 <div class="wrap">
   <header class="hero">
     <span class="eyebrow">Lisans tezi · Proje defteri</span>
@@ -306,6 +305,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
         <tr><td>07_web_verisi</td><td>Sitedeki tüm grafik ve sayıları tek bir veri dosyasına aktarır.</td><td><span class="mono">web/tez_verisi.json</span></td><td><span class="pill p-done">Tamamlandı</span></td></tr>
         <tr><td>08_anlamlilik</td><td>Döngü oranları için blok bootstrap, gecikmeler için faz rastgeleleştirilmiş yapay seriler, fırtına olasılığı için 500 rastgele küme ve lojistik regresyon, konum için permütasyon testi.</td><td><span class="mono">08_*.csv, 08_anlamlilik.json</span></td><td><span class="pill p-done">Tamamlandı</span></td></tr>
         <tr><td>09_tam_dongu_ve_siddet</td><td>Döngü 23'ü 1996–1999 ile tamamlar (GOES-8/9/10, OMNI2, GOES-9 katsayısı). Faz eşleşmeli ve tam döngü karşılaştırması (S4 ve S1). Patlama büyüklüğü ile fırtına şiddeti ilişkisi. Döngü bazında güç yasası. Her adımda veri kalitesi kontrolleri ve sürüm kaydı.</td><td><span class="mono">flare_final_1996.parquet, omni2_*_1996.parquet, 09_*.csv, 09_sonuclar.json, surum_kaydi_09.json</span></td><td><span class="pill p-done">Tamamlandı</span></td></tr>
+        <tr><td>10_guc_yasasi_ve_cme</td><td>A: güç yasası duyarlılığı (net/ham akı × alt sınır M1/M2/M5, döngülerin arka plan düzeyi, aynı patlamaları ölçen uydu çiftlerinde α farkı). B: CDAW LASCO (ver2, konum açısı düzeltmeli), Richardson–Cane ICME listesi ve DONKI 3B çözümlemeleri; ayrıştırma, bilinen satırlarla doğrulama, V_transit ve Dst'nin yeniden üretilmesi, kataloglar arası hız karşılaştırması. C: CME hızı → varış süresi ve varış hızı. D: fırtına şiddetini açıklayan etkenler (çapraz doğrulamalı R²). E: patlama → CME → fırtına zinciri; belirsiz eşleşmeler ayrı işaretli.</td><td><span class="mono">cme_cdaw.parquet, icme_rc.parquet, donki_cme.parquet, flare_cme_eslesme.parquet, 10_*.csv, 10_sonuclar.json, surum_kaydi_10.json</span></td><td><span class="pill p-next">Çalıştırılacak</span></td></tr>
       </tbody>
     </table></div>
   </section>
@@ -485,7 +485,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
     <div class="sec-head">
       <span class="eyebrow">Hoca sunumu</span>
       <h2>Konuşma akışı ve olası sorular</h2>
-      <p class="lede"><a href="index.html">Tez sitesi</a> sunum sırasıyla kuruldu. Sağ üstteki <b>Sunum modu</b> düğmesiyle tam ekran açılır, ← → tuşlarıyla bölümler arasında geçilir. Toplam 10–12 dakika.</p>
+      <p class="lede"><a href="index.html">Tez sitesi</a> ("Güneş Döngüleri 23–25") sunum sırasıyla kuruldu. Sağ üstteki <b>Sunum modu</b> düğmesiyle tam ekran açılır, ← → tuşlarıyla bölümler arasında geçilir. Toplam 10–12 dakika.</p>
     </div>
     <div class="road">
       <div class="ph"><span class="n">1</span><div class="t"><h3>Açılış sahnesi · 1 dk</h3><p>Kaydırıcıyı 2003'e getir. "Bu yıl 33 X patlaması oldu. En büyüğü 4 Kasım'da batı kenarından çıktı; ardından Dst yalnızca −29 nT." Sonra 2024'e geç. Tezin sorusu: Güneş'teki aktivite Dünya'ya nasıl yansıyor?</p></div></div>
@@ -625,6 +625,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
       <div class="entry"><time datetime="2026-11-05">05.11.2026</time><div class="t"><p><b>Veri çekme başladı: 01_veri_cekme defteri hazırlandı.</b></p><p class="src">Tunahan'ın kararı.</p></div></div>
       <div class="entry"><time datetime="2026-11-05">05.11.2026</time><div class="t"><p><b>Ana flare listesi, ölçek düzeltmesi yapılmış NCEI bilimsel kalite flare özetleri olacak. HEK listesi ön analiz ve karşılaştırma için.</b></p><p class="src">Öneri. Onay bekleniyor.</p></div></div>
       <div class="entry"><time datetime="2026-11-05">05.11.2026</time><div class="t"><p><b>01 defteri çalıştırıldı, tüm veriler Drive'a indi. Döngü maksimumları kesinleşti: 2001-11, 2014-04, 2024-10.</b></p><p class="src">Sonuç. Defter sürüm 1.2'ye güncellendi (değişken çakışması ve uyarılar düzeltildi).</p></div></div>
+      <div class="entry"><time datetime="2026-12-09">09.12.2026</time><div class="t"><p><b>10 defteri hazırlandı (güç yasası duyarlılığı ve CME verisi tek defterde). CME kaynakları: CDAW LASCO kataloğu, Richardson–Cane ICME listesi (23.07.2026 sürümü), NASA DONKI. CDAW'nin 31.03.2026 sürüm notu: 01.08.2019–18.01.2024 arasındaki konum açıları ~2·B0 (en çok ±14°) kaymıştı; hız ve genişlik etkilenmedi. Düzeltilmiş sürüm (UNIVERSAL_ver2) kullanılıyor ve düzeltme veriyle ayrıca sınanıyor. Belirsiz patlama–CME eşleşmeleri zorlanmıyor. 31 otomatik kontrol; sahte veriyle uçtan uca denendi.</b></p><p class="src">Sonuç.</p></div></div>
       <div class="entry"><time datetime="2026-12-09">09.12.2026</time><div class="t"><p><b>09 sonuçları: tüm veri kalitesi kontrolleri geçti (19 kontrol, 0 başarısız; A1 iki kez çalıştığı için sayı 15 yerine 19). Döngü 23 leke başına şiddetli fırtınada öne çıkıyor (faz eşleşmeli 2,78×, p = 0,0002; uydudan bağımsız) ve güç yasası üssü daha düşük (2,02 ve 2,10, anlamlı; kalibrasyondan bağımsız). Patlama sayısı farkı kalibrasyona bağlı. Patlama büyüklüğü fırtına şiddetinin yalnızca %5–7'sini açıklıyor. K2, K3 ve K5 güncellendi; ana sonuç taslağı yazıldı.</b></p><p class="src">Sonuç.</p></div></div>
       <div class="entry"><time datetime="2026-12-09">09.12.2026</time><div class="t"><p><b>09 defteri hazırlandı: Döngü 23 1996–1999 ile tamamlanıyor (GOES-8/9/10, OMNI2), GOES-9 katsayısı çözülüyor, faz eşleşmeli karşılaştırma (her döngünün ilk 73 ayı), patlama büyüklüğü–fırtına şiddeti testi (K3 ikinci yarı), döngü bazında güç yasası (S3). 14 otomatik veri kalitesi kontrolü; sahte veriyle uçtan uca denendi, bilinen katsayıları ve üssü geri buldu.</b></p><p class="src">Sonuç.</p></div></div>
       <div class="entry"><time datetime="2026-11-10">10.11.2026</time><div class="t"><p><b>İlke: çekilen tüm veriler kusursuz olmalı. CME verisi (hız, Dünya'ya varış süresi) ayrı bir veri seti olarak eklenecek. "Sorunlar ve çözümler" tablosu açıldı.</b></p><p class="src">Tunahan'ın kararı.</p></div></div>
@@ -702,11 +703,13 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
         <tr><td>12–96 saat penceresi başka kaynaklı fırtınaları da içerebilir</td><td>Rastgele fırtına oranı %8–29</td><td>ICME listesiyle fırtınanın gerçek kaynağını (CME / hızlı güneş rüzgârı) ayırmak</td><td><span class="pill p-next">Planlandı</span></td></tr>
         <tr><td>Kütüphane sürümleri sabit değil</td><td>Colab ortamı zamanla değişiyor</td><td>09'dan itibaren her defter sürüm kaydı yazıyor (surum_kaydi_09.json)</td><td><span class="pill p-done">Çözüldü</span></td></tr>
         <tr><td>Colab NASA sunucularına erişemedi (09.12.2026)</td><td>SPDF ve CDAWeb zaman aşımı / ağ erişilemez</td><td>1996–1999 OMNI dosyaları tarayıcıyla resmi SPDF adresinden indirildi, Drive'a yüklendi; 55 sütun, doğru yıl, tam saat sayısı kontrol edildi; SHA-256 ve "elle indirildi" notu kayda yazıldı</td><td><span class="pill p-done">Çözüldü</span></td></tr>
-        <tr><td>Güç yasası sonucu arka plan çıkarmaya duyarlı</td><td>09-D: net akıda D23 üssü düşük, ham akıda fark yok</td><td>Daha yüksek alt sınırlarla (M2, M5) ve uydu bazında duyarlılık testi</td><td><span class="pill p-next">Sırada</span></td></tr>
+        <tr><td>Güç yasası sonucu arka plan çıkarmaya duyarlı</td><td>09-D: net akıda D23 üssü düşük, ham akıda fark yok</td><td>10-A: net/ham × M1/M2/M5 ızgarası, arka plan düzeyleri, aynı patlamaları ölçen uydu çiftlerinde α farkı; otomatik karar kuralı</td><td><span class="pill p-mid">Defter hazır</span></td></tr>
+        <tr><td>CDAW konum açısı hatası (2019-08 → 2024-01)</td><td>Katalog sürüm notu (31.03.2026): görüntü yönlendirmesinde işaret hatası, CPA ve MPA ~2·B0 kaymış</td><td>Düzeltilmiş UNIVERSAL_ver2 kullanılıyor; iki sürüm varsa farkın 2·B0'a eşit olduğu, ayrıca patlama konumlarıyla eğimin ≈ 0 olduğu sınanıyor</td><td><span class="pill p-mid">Defter hazır</span></td></tr>
+        <tr><td>LASCO hızları izdüşüm</td><td>Dünya'ya yönelik (halo) CME'lerde gerçek hız daha büyük</td><td>2010 sonrası DONKI 3B hızlarıyla karşılaştırma; halo bayrağı ayrı açıklayıcı</td><td><span class="pill p-mid">Defter hazır</span></td></tr>
       </tbody>
     </table></div>
     <div class="card">
-      <div class="card-top"><h3>CME verisi için kalite planı</h3><span class="pill p-next">Planlandı</span></div>
+      <div class="card-top"><h3>CME verisi için kalite planı</h3><span class="pill p-mid">10 defterinde uygulandı</span></div>
       <ul>
         <li><b>SOHO/LASCO CDAW kataloğu (1996–):</b> her CME için zaman, açısal genişlik, doğrusal hız, halo bilgisi. Bilinen sorunlar: hızlar gökyüzü düzleminde ölçüldüğü için Dünya'ya yönelik CME'lerde gerçek hızı düşük gösterir; elle hazırlanmış katalog, "zayıf olay" notları var; SOHO'nun 1998 yazındaki kesintisi gibi veri boşlukları.</li>
         <li><b>Richardson ve Cane ICME listesi (1996–):</b> CME'nin Dünya'ya gerçekten ulaştığı an, yerinde ölçülen hız, ilişkili LASCO CME'si ve Dst. Varış süresini doğrudan verir.</li>
@@ -724,7 +727,8 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
     </div>
     <ol class="qs">
       <li><s>Hocaya sunum.</s> Tamamlandı: konu onaylandı, sonunda net bir sonuç istendi.</li>
-      <li><b>09 tamamlandı (09.12.2026).</b> Sırada: güç yasası duyarlılık testi (alt sınır M2/M5, uydu bazında) ve CME verisi (10): CDAW, Richardson–Cane ICME listesi, DONKI. K3'te açıklanamayan ~%94'lük kısmın CME hızı ve yönüyle ne kadar açıklandığı test edilecek.</li>
+      <li><b>10 hazır (09.12.2026): Colab'de çalıştırılıp çıktılar gönderilecek.</b> NASA sunucularına erişilemezse hücre tarayıcıyla indirilecek bağlantıları ve Drive'daki dosya adlarını yazıyor.</li>
+      <li><s><b>09 tamamlandı (09.12.2026).</b></s> Sırada: güç yasası duyarlılık testi (alt sınır M2/M5, uydu bazında) ve CME verisi (10): CDAW, Richardson–Cane ICME listesi, DONKI. K3'te açıklanamayan ~%94'lük kısmın CME hızı ve yönüyle ne kadar açıklandığı test edilecek.</li>
       <li><b>Anlamlılık testleri (08) tamamlandı.</b> Sonuç adayları güncellendi. Sırada: K3'ün ikinci yarısı için akı–fırtına şiddeti testi ve S3.</li>
       <li style="display:none"> Döngü oranları için blok bootstrap, gecikmeler için faz rastgeleleştirilmiş yapay seriler, fırtına olasılığı için 500 rastgele küme ve lojistik regresyon, konum için permütasyon testi.</li>
       <li><b>S3 güç yasası (09 defteri).</b> Arka planı çıkarılmış pik akılarla maksimum olabilirlik üssü, döngü bazında; eşik seçimine duyarlılık; Hudson ve ark. (1,97) ile karşılaştırma.</li>
