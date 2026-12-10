@@ -81,3 +81,10 @@ Kullanılan başlıca kütüphaneler: `pandas`, `numpy`, `matplotlib`, `xarray`,
 3. S3: döngü bazında güç yasası üssü (arka planı çıkarılmış akılarla)
 4. S4: SARIMA, Prophet ve LSTM; zamana göre ayrılmış test, basit referans modellerle karşılaştırma
 5. SOHO/LASCO CME kataloğunun eklenmesi ve S5'in CME üzerinden tekrarı
+
+## Model laboratuvarı (geliştirme)
+
+- [Model Lab](https://abdullahkilic-creator.github.io/gunes-tezi/model-lab.html): deneylerin doğrulama ve tarihsel test sonuçları, kaynak sürümleri ve geçmişi.
+- 17 numaralı defter, aylık M+X sayısının 12 aylık toplamı için pilot deneydir. Bu sonuçlar tezin orijinal sonuçlarından ayrıdır.
+- Yerelde Python 3.13 ile `pip install -r requirements-lab.txt`, ardından `python scripts/run_experiments.py` çalıştırılabilir. Kaynak veri blob'u sabitlenmiştir; veri değişikliği yeni deney protokolü gerektirir.
+- Her çalıştırma `docs/model-results/history.json` dosyasına ayrı bir kayıt ekler. Model seçimi doğrulama verisine göre yapılır; tarihsel test daha önce görüldüğü için kör test değildir. Yalnızca gözden geçirilmiş sonuçlar ana teze aktarılmalıdır.

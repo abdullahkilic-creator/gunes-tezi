@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "id": "pilot-17-local-20261211",
+      "timestamp": "2026-12-11",
+      "experiment": "17 / v0.1",
+      "status": "pilot",
+      "source_commit": "a89fe5de9092dbf392bf5482924ff6848ca1d3ff",
+      "data_blob": "5d91a8cc65155e5df20f8a993bb636bc5c592272",
+      "data_period": "2000-01 – 2025-12",
+      "target": "M+X / sonraki 12 ay toplamı",
+      "selection": "Doğrulama MAE",
+      "selected": "Ridge(log1p), alpha=10",
+      "counts": {
+        "train": 84,
+        "validation": 121,
+        "refit": 216,
+        "test": 62
+      },
+      "versions": {
+        "python": "3.13.5",
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "sklearn": "1.8.0",
+        "scipy": "1.17.0",
+        "matplotlib": "3.10.8"
+      },
+      "validation": [
+        {
+          "model": "Ridge(log1p), alpha=10",
+          "MAE": 64.90793550662343,
+          "WAPE": 46.49180249986051,
+          "Dogruluk": 53.50819750013949,
+          "Skill": 0.28399487680723545
+        },
+        {
+          "model": "Ridge(log1p), alpha=100",
+          "MAE": 66.77637084301779,
+          "WAPE": 47.830112306903175,
+          "Dogruluk": 52.169887693096825,
+          "Skill": 0.2633840029168427
+        },
+        {
+          "model": "Poisson, alpha=1",
+          "MAE": 71.060095,
+          "WAPE": 50.898429,
+          "Dogruluk": 49.101571,
+          "Skill": 0.21613
+        },
+        {
+          "model": "Poisson, alpha=10",
+          "MAE": 72.567326,
+          "WAPE": 51.978017,
+          "Dogruluk": 48.021983,
+          "Skill": 0.199503
+        },
+        {
+          "model": "Persistence",
+          "MAE": 90.65289256198348,
+          "WAPE": 64.93222044633873,
+          "Dogruluk": 35.06777955366127,
+          "Skill": 0
+        },
+        {
+          "model": "Son 6 ay x 2",
+          "MAE": 93.24793388429752,
+          "WAPE": 66.79097851180963,
+          "Dogruluk": 33.20902148819037,
+          "Skill": -0.028626128179414678
+        },
+        {
+          "model": "HGB Poisson",
+          "MAE": 95.93762,
+          "WAPE": 68.717528,
+          "Dogruluk": 31.282472,
+          "Skill": -0.058296
+        }
+      ],
+      "test": [
+        {
+          "model": "Persistence",
+          "MAE": 186.98387096774192,
+          "WAPE": 55.212649426108484,
+          "Dogruluk": 44.787350573891516,
+          "Skill": 0
+        },
+        {
+          "model": "Ridge(log1p), alpha=10",
+          "MAE": 142.83027386678958,
+          "WAPE": 42.1749629934798,
+          "Dogruluk": 57.8250370065202,
+          "Skill": 0.2361358595927754
+        }
+      ],
+      "predictions": [],
+      "notes": "Yerelde GitHub JSON'undan alınan 312 aylık SN/M+X dizileriyle model kodu yeniden çalıştırıldı; toplam ve sıralı kontrol toplamları eşleşti. Tam notebook ve otomatik yayın henüz çalıştırılmadı. Döngü 25 kör test değildir; 11C ile veri kapsamı eşleştirilmedi."
+    }
+  ]
+}
