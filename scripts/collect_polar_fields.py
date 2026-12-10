@@ -9,7 +9,6 @@ from urllib.request import Request, urlopen
 from html.parser import HTMLParser
 import pandas as pd
 import numpy as np
-import drms
 
 class PageText(HTMLParser):
     def __init__(self):
@@ -59,6 +58,7 @@ def wso(out):
 
 def hmi(out):
     # Documented DRMS example: hmi.meanpf_720s, T_REC, CAPN2, CAPS2.
+    import drms
     client=drms.Client()
     results=[]
     for year in range(2010,2026):
@@ -94,7 +94,12 @@ def main():
     p.add_argument("--out",required=True,type=Path)
     out=p.parse_args().out
     out.mkdir(parents=True,exist_ok=True)
-    info={"created_utc":datetime.now(timezone.utc).isoformat(),"wso":wso(out),"hmi":hmi(out),
+    wso_results=wso(out)
+    try:
+        hmi_results=hmi(out)
+    except Exception as exc:
+        hmi_results=[{"year":y,"status":"unavailable","error":f"{type(exc).__name__}: {exc}"} for y in range(2010,2026)]
+    info={"created_utc":datetime.now(timezone.utc).isoformat(),"wso":wso_results,"hmi":hmi_results,
           "warning":"WSO responses are diagnostic only. HMI is a separate instrument and T_REC is TAI, not UTC. Verify units, QUALITY, sample completeness, time availability, and cross-calibration before modeling."}
     (out/"manifest.json").write_text(json.dumps(info,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({"hmi_years_retrieved":sum(x["status"]=="downloaded_unreviewed" for x in info["hmi"]),"wso_approved":False}))

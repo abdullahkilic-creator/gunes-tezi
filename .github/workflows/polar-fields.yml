@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - run: python -m pip install drms pandas numpy
+      - run: python -m pip install drms==0.9.1 pandas==2.2.3 numpy==2.3.5 packaging==25.0
       - run: python scripts/collect_polar_fields.py --out polar-output
       - uses: actions/upload-artifact@v4
         with:
