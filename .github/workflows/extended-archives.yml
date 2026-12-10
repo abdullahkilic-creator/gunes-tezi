@@ -1,0 +1,45 @@
+name: Extended research archives - data acquisition
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/collect_extended_archives.py'
+      - '.github/workflows/extended-archives.yml'
+permissions:
+  contents: read
+concurrency:
+  group: extended-research-archives
+  cancel-in-progress: false
+jobs:
+  acquire:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        group: [core, omni5-1981-1994, omni5-1995-2004, omni5-2005-2014, omni5-2015-2025, donki-2010-2017, donki-2018-2025, solar_region_summaries-1996-2005, solar_region_summaries-2006-2015, solar_region_summaries-2016-2025, geomag_forecast-2022-2025, daypre-2013-2025]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Collect and check archive
+        run: python scripts/collect_extended_archives.py --group "${{ matrix.group }}" --out archive-output
+      - name: Store manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: manifest-${{ matrix.group }}
+          path: archive-output/manifest.json
+          retention-days: 90
+      - name: Store downloaded records
+        uses: actions/upload-artifact@v4
+        with:
+          name: records-${{ matrix.group }}
+          path: archive-output/raw/
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Check completeness
+        run: python -c "import json; d=json.load(open('archive-output/manifest.json')); assert d['status']=='candidate_complete', 'Incomplete source retrieval: inspect manifest artifact'"

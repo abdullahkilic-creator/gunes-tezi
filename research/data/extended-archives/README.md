@@ -1,0 +1,25 @@
+# Extended research archives (acquisition, not scientific approval)
+
+2025-12-31 is the historical experiment cutoff. A new observation vintage is documented separately; no future data is used as input at past forecast origins.
+
+## Run and retrieve
+[Actions](https://github.com/abdullahkilic-creator/gunes-tezi/actions/workflows/extended-archives.yml) runs twelve independently recorded groups. Each group uploads an exact URL/size/SHA-256 manifest and raw records (OMNI text losslessly gzip-compressed). Artifacts are **not** committed to git and expire after 30 days (manifest 90 days, subject to repository policy). Download to durable research storage, retain original citations and terms. A green job is a structural retrieval check, not model/data quality approval. A failed group may have usable partial artifacts. No scientific website numbers are changed by this workflow.
+
+- Core: Lockwood et al. homogeneous aaH daily and 3-hourly 1868–2017 (DOI 10.1051/swsc/2018044, supplement); WSO polar series (official Polar.html, access attempted, numeric series must be checked); CATCH 707 coronal-hole parameters (Heinemann et al. 2019, DOI 10.1007/s11207-019-1539-y, CDS J/other/SoPh/294.144); NOAA SEP 1976+ (HTML); NCEI GOES 8–19 science-quality composite XRS flare report v1.0.1 yearly CSV 1995–2025 plus metadata. GOES composite is an **independent alternative** to the original calibrated catalog, not a silent replacement for it. Compare overlap and use compatible definition before merging.
+- NASA SPDF OMNI 5-min 1981–2025 (45 annual ASCII files; approx. 1.5 GB before gzip). Pre-1995 coverage is limited; time shifted to bow shock, not real-time L1 measurements. DOI 10.48322/gbpg-5r77; [format/coverage](https://omniweb.gsfc.nasa.gov/html/omni_min_data.html).
+- NASA CCMC DONKI [current API](https://ccmc.gsfc.nasa.gov/tools/API/) 2010–2025: CME/CMEAnalysis (including analysis versions), FLR, GST, IPS, SEP, HSS, WSAEnlilSimulations. New host/path tested by acquisition, not assumed working. Year windows with monthly fallback. Empty API result is not proof of complete observational coverage. Keep issue/submission times and provenance.
+- NOAA daily archives: SRS 1996–2025, geomag_forecast 2022–2025, daypre 2013–2025. Use annual SRS tarball when listed; otherwise enumerate provider's month listing, downloading only actual named reports. Missing archive months and dates must be audited; filename date is not an issue timestamp. Known daypre gaps 2021–2023. [NOAA archive descriptions](https://www.ncei.noaa.gov/products/space-weather/partners/swpc-products-and-data).
+- Sources already acquired: 1963–2025 OMNI2/SILSO, GFZ, CDAW, Richardson–Cane, HELIO4CAST ICME/SIR. Reuse previous artifact and manifest rather than downloading duplicates.
+
+## Remaining packages requiring an explicit access/storage review
+These are tracked, not claimed downloaded:
+- Official full aa index 1868–present: [ISGI](https://isgi.unistra.fr/data_download.php) requires email submission. Do not submit email on user's behalf without confirmation. aaH supplement is separate and ends 2017.
+- SDO/HMI SHARP / SWAN-SF: [original benchmark DOI 10.7910/DVN/EBCFKM](https://doi.org/10.7910/DVN/EBCFKM), 2010–2018, 4098 active regions; inspect file inventory/license and access terms, download numerical series not entire FITS image archive. SHARP NRT and definitive series are distinct; do not mix availability. Other possible data [JSOC](https://jsoc.stanford.edu/). 
+- 1-min OMNI and actual unshifted L1 ACE/DSCOVR archives: select versions, metadata and cadence; multi-GB storage plan. [DSCOVR archive](https://www.ncei.noaa.gov/products/deep-space-climate-observatory-dscovr), [NASA SPDF](https://spdf.gsfc.nasa.gov/). 5-min OMNI is not a replacement for L1 operational measurement timestamps.
+- NOAA WSA-Enlil full model output: [archive portal](https://www.ncei.noaa.gov/cloud-access/space-weather-portal/download?inst=ENLIL&products=swpc_wsaenlil_bkg%2Cswpc_wsaenlil_cme&sat=SWPC-Models), 2011+; first collect compact DONKI simulation records, later choose full model grids by research need.
+- Kyoto Dst and AE additional record 1957+: [WDC Kyoto](https://wdc.kugi.kyoto-u.ac.jp/dstae/index.html) access and terms; OMNI uses Kyoto Dst already.
+- Original thesis flare_final_1996.parquet and original GOES calibration/source logs: friend must share processed dataset or original calibration pipeline must be reproduced. The independent NCEI science-quality report is not proof of equivalence.
+- WSO polar field failure if inaccessible: seek official mirror/source permissions; do not fabricate values. WSO centered average and filtered data cannot be blindly used at historical origin.
+
+## Monte Carlo design decision (future implementation)
+Preserve original 5000-path baseline. Compare 10000, 50000 and 100000 paths with fixed seeds, convergence and Monte Carlo uncertainty. More paths reduce simulation sampling noise, not physical or parameter uncertainty. aaH, polar field and historic activity inform cycle scenarios only after validation. Use joint event classes and hindcasts, not independent X/M+X Poisson draws.
