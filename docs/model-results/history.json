@@ -95,6 +95,475 @@
       ],
       "predictions": [],
       "notes": "Yerelde GitHub JSON'undan alınan 312 aylık SN/M+X dizileriyle model kodu yeniden çalıştırıldı; toplam ve sıralı kontrol toplamları eşleşti. Tam notebook ve otomatik yayın henüz çalıştırılmadı. Döngü 25 kör test değildir; 11C ile veri kapsamı eşleştirilmedi."
+    },
+    {
+      "id": "actions-48665500707-1",
+      "timestamp": "2026-12-10T22:45:27.536867+00:00",
+      "experiment": "17 / v0.1",
+      "status": "pilot",
+      "source_commit": "b1d42417b43571172de52ba03c2693a8a1b32fc5",
+      "notebook_sha256": "e649c01aead249f42f62b62079cbec8fb640bfc2c350b05b9e9a79fcf6c0843a",
+      "data_blob": "5d91a8cc65155e5df20f8a993bb636bc5c592272",
+      "data_period": "2000-01 – 2025-12",
+      "target": "M+X / sonraki 12 ay toplamı",
+      "selection": "Doğrulama MAE",
+      "selected": "Ridge(log1p), alpha=10",
+      "counts": {
+        "train": 84,
+        "validation": 121,
+        "refit": 216,
+        "test": 62
+      },
+      "versions": {
+        "python": "3.13.18",
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "sklearn": "1.8.0",
+        "scipy": "1.17.0",
+        "matplotlib": "3.10.8"
+      },
+      "validation": [
+        {
+          "model": "Ridge(log1p), alpha=10",
+          "MAE": 64.9079355066,
+          "WAPE": 46.4918024999,
+          "Dogruluk": 53.5081975001,
+          "Skill": 0.2839948768
+        },
+        {
+          "model": "Ridge(log1p), alpha=100",
+          "MAE": 66.776370843,
+          "WAPE": 47.8301123069,
+          "Dogruluk": 52.1698876931,
+          "Skill": 0.2633840029
+        },
+        {
+          "model": "Poisson, alpha=1",
+          "MAE": 71.0600952873,
+          "WAPE": 50.8984285193,
+          "Dogruluk": 49.1015714807,
+          "Skill": 0.2161298633
+        },
+        {
+          "model": "Poisson, alpha=10",
+          "MAE": 72.5673258878,
+          "WAPE": 51.978017122,
+          "Dogruluk": 48.021982878,
+          "Skill": 0.1995034705
+        },
+        {
+          "model": "Persistence",
+          "MAE": 90.652892562,
+          "WAPE": 64.9322204463,
+          "Dogruluk": 35.0677795537,
+          "Skill": 0.0
+        },
+        {
+          "model": "Son 6 ay x 2",
+          "MAE": 93.2479338843,
+          "WAPE": 66.7909785118,
+          "Dogruluk": 33.2090214882,
+          "Skill": -0.0286261282
+        },
+        {
+          "model": "HGB Poisson",
+          "MAE": 95.9376204181,
+          "WAPE": 68.7175283881,
+          "Dogruluk": 31.2824716119,
+          "Skill": -0.058296296
+        }
+      ],
+      "test": [
+        {
+          "model": "Persistence",
+          "MAE": 186.9838709677,
+          "WAPE": 55.2126494261,
+          "Dogruluk": 44.7873505739,
+          "Skill": 0.0
+        },
+        {
+          "model": "Ridge(log1p), alpha=10",
+          "MAE": 142.8302738668,
+          "WAPE": 42.1749629935,
+          "Dogruluk": 57.8250370065,
+          "Skill": 0.2361358596
+        }
+      ],
+      "predictions": [
+        {
+          "origin": "2019-11",
+          "actual_next_12m": 2.0,
+          "persistence": 3.0,
+          "selected_prediction": 0.0
+        },
+        {
+          "origin": "2019-12",
+          "actual_next_12m": 2.0,
+          "persistence": 3.0,
+          "selected_prediction": 0.0
+        },
+        {
+          "origin": "2020-01",
+          "actual_next_12m": 2.0,
+          "persistence": 3.0,
+          "selected_prediction": 0.2870177369
+        },
+        {
+          "origin": "2020-02",
+          "actual_next_12m": 2.0,
+          "persistence": 3.0,
+          "selected_prediction": 0.237591135
+        },
+        {
+          "origin": "2020-03",
+          "actual_next_12m": 2.0,
+          "persistence": 3.0,
+          "selected_prediction": 0.7070789752
+        },
+        {
+          "origin": "2020-04",
+          "actual_next_12m": 3.0,
+          "persistence": 3.0,
+          "selected_prediction": 2.7961880711
+        },
+        {
+          "origin": "2020-05",
+          "actual_next_12m": 6.0,
+          "persistence": 1.0,
+          "selected_prediction": 6.2496103319
+        },
+        {
+          "origin": "2020-06",
+          "actual_next_12m": 6.0,
+          "persistence": 1.0,
+          "selected_prediction": 11.1774599448
+        },
+        {
+          "origin": "2020-07",
+          "actual_next_12m": 10.0,
+          "persistence": 1.0,
+          "selected_prediction": 6.8600075147
+        },
+        {
+          "origin": "2020-08",
+          "actual_next_12m": 11.0,
+          "persistence": 1.0,
+          "selected_prediction": 14.7349283488
+        },
+        {
+          "origin": "2020-09",
+          "actual_next_12m": 13.0,
+          "persistence": 1.0,
+          "selected_prediction": 11.4263990759
+        },
+        {
+          "origin": "2020-10",
+          "actual_next_12m": 20.0,
+          "persistence": 1.0,
+          "selected_prediction": 17.5997525604
+        },
+        {
+          "origin": "2020-11",
+          "actual_next_12m": 23.0,
+          "persistence": 2.0,
+          "selected_prediction": 90.4085323884
+        },
+        {
+          "origin": "2020-12",
+          "actual_next_12m": 31.0,
+          "persistence": 2.0,
+          "selected_prediction": 130.2093406492
+        },
+        {
+          "origin": "2021-01",
+          "actual_next_12m": 36.0,
+          "persistence": 2.0,
+          "selected_prediction": 137.5179313607
+        },
+        {
+          "origin": "2021-02",
+          "actual_next_12m": 39.0,
+          "persistence": 2.0,
+          "selected_prediction": 75.8367043106
+        },
+        {
+          "origin": "2021-03",
+          "actual_next_12m": 55.0,
+          "persistence": 2.0,
+          "selected_prediction": 96.4647950213
+        },
+        {
+          "origin": "2021-04",
+          "actual_next_12m": 87.0,
+          "persistence": 3.0,
+          "selected_prediction": 98.1440275797
+        },
+        {
+          "origin": "2021-05",
+          "actual_next_12m": 105.0,
+          "persistence": 6.0,
+          "selected_prediction": 43.3807309285
+        },
+        {
+          "origin": "2021-06",
+          "actual_next_12m": 108.0,
+          "persistence": 6.0,
+          "selected_prediction": 37.4346405663
+        },
+        {
+          "origin": "2021-07",
+          "actual_next_12m": 111.0,
+          "persistence": 10.0,
+          "selected_prediction": 52.4175878036
+        },
+        {
+          "origin": "2021-08",
+          "actual_next_12m": 141.0,
+          "persistence": 11.0,
+          "selected_prediction": 60.1344024916
+        },
+        {
+          "origin": "2021-09",
+          "actual_next_12m": 153.0,
+          "persistence": 13.0,
+          "selected_prediction": 84.4749163662
+        },
+        {
+          "origin": "2021-10",
+          "actual_next_12m": 166.0,
+          "persistence": 20.0,
+          "selected_prediction": 86.8874731135
+        },
+        {
+          "origin": "2021-11",
+          "actual_next_12m": 168.0,
+          "persistence": 23.0,
+          "selected_prediction": 128.719405552
+        },
+        {
+          "origin": "2021-12",
+          "actual_next_12m": 204.0,
+          "persistence": 31.0,
+          "selected_prediction": 182.9704049523
+        },
+        {
+          "origin": "2022-01",
+          "actual_next_12m": 240.0,
+          "persistence": 36.0,
+          "selected_prediction": 188.6018600713
+        },
+        {
+          "origin": "2022-02",
+          "actual_next_12m": 290.0,
+          "persistence": 39.0,
+          "selected_prediction": 233.1315547385
+        },
+        {
+          "origin": "2022-03",
+          "actual_next_12m": 296.0,
+          "persistence": 55.0,
+          "selected_prediction": 216.3069588195
+        },
+        {
+          "origin": "2022-04",
+          "actual_next_12m": 272.0,
+          "persistence": 87.0,
+          "selected_prediction": 278.6060774125
+        },
+        {
+          "origin": "2022-05",
+          "actual_next_12m": 309.0,
+          "persistence": 105.0,
+          "selected_prediction": 358.5996829783
+        },
+        {
+          "origin": "2022-06",
+          "actual_next_12m": 330.0,
+          "persistence": 108.0,
+          "selected_prediction": 301.8263636292
+        },
+        {
+          "origin": "2022-07",
+          "actual_next_12m": 374.0,
+          "persistence": 111.0,
+          "selected_prediction": 309.2561952418
+        },
+        {
+          "origin": "2022-08",
+          "actual_next_12m": 370.0,
+          "persistence": 141.0,
+          "selected_prediction": 257.3282931751
+        },
+        {
+          "origin": "2022-09",
+          "actual_next_12m": 393.0,
+          "persistence": 153.0,
+          "selected_prediction": 286.1307377654
+        },
+        {
+          "origin": "2022-10",
+          "actual_next_12m": 380.0,
+          "persistence": 166.0,
+          "selected_prediction": 288.9162434158
+        },
+        {
+          "origin": "2022-11",
+          "actual_next_12m": 391.0,
+          "persistence": 168.0,
+          "selected_prediction": 240.7309985196
+        },
+        {
+          "origin": "2022-12",
+          "actual_next_12m": 372.0,
+          "persistence": 204.0,
+          "selected_prediction": 274.9026008796
+        },
+        {
+          "origin": "2023-01",
+          "actual_next_12m": 366.0,
+          "persistence": 240.0,
+          "selected_prediction": 317.5312958608
+        },
+        {
+          "origin": "2023-02",
+          "actual_next_12m": 363.0,
+          "persistence": 290.0,
+          "selected_prediction": 378.4907460046
+        },
+        {
+          "origin": "2023-03",
+          "actual_next_12m": 397.0,
+          "persistence": 296.0,
+          "selected_prediction": 389.3479089633
+        },
+        {
+          "origin": "2023-04",
+          "actual_next_12m": 438.0,
+          "persistence": 272.0,
+          "selected_prediction": 342.1779245005
+        },
+        {
+          "origin": "2023-05",
+          "actual_next_12m": 533.0,
+          "persistence": 309.0,
+          "selected_prediction": 397.6386004963
+        },
+        {
+          "origin": "2023-06",
+          "actual_next_12m": 562.0,
+          "persistence": 330.0,
+          "selected_prediction": 469.3579503267
+        },
+        {
+          "origin": "2023-07",
+          "actual_next_12m": 609.0,
+          "persistence": 374.0,
+          "selected_prediction": 505.0254183865
+        },
+        {
+          "origin": "2023-08",
+          "actual_next_12m": 703.0,
+          "persistence": 370.0,
+          "selected_prediction": 472.4573427106
+        },
+        {
+          "origin": "2023-09",
+          "actual_next_12m": 726.0,
+          "persistence": 393.0,
+          "selected_prediction": 446.1037346673
+        },
+        {
+          "origin": "2023-10",
+          "actual_next_12m": 808.0,
+          "persistence": 380.0,
+          "selected_prediction": 390.8733821964
+        },
+        {
+          "origin": "2023-11",
+          "actual_next_12m": 872.0,
+          "persistence": 391.0,
+          "selected_prediction": 350.4633395463
+        },
+        {
+          "origin": "2023-12",
+          "actual_next_12m": 938.0,
+          "persistence": 372.0,
+          "selected_prediction": 273.8653396807
+        },
+        {
+          "origin": "2024-01",
+          "actual_next_12m": 946.0,
+          "persistence": 366.0,
+          "selected_prediction": 271.5934959863
+        },
+        {
+          "origin": "2024-02",
+          "actual_next_12m": 947.0,
+          "persistence": 363.0,
+          "selected_prediction": 278.832182059
+        },
+        {
+          "origin": "2024-03",
+          "actual_next_12m": 913.0,
+          "persistence": 397.0,
+          "selected_prediction": 253.1543688654
+        },
+        {
+          "origin": "2024-04",
+          "actual_next_12m": 896.0,
+          "persistence": 438.0,
+          "selected_prediction": 274.6726820728
+        },
+        {
+          "origin": "2024-05",
+          "actual_next_12m": 765.0,
+          "persistence": 533.0,
+          "selected_prediction": 331.3700898444
+        },
+        {
+          "origin": "2024-06",
+          "actual_next_12m": 731.0,
+          "persistence": 562.0,
+          "selected_prediction": 425.0606870352
+        },
+        {
+          "origin": "2024-07",
+          "actual_next_12m": 638.0,
+          "persistence": 609.0,
+          "selected_prediction": 537.6128361191
+        },
+        {
+          "origin": "2024-08",
+          "actual_next_12m": 560.0,
+          "persistence": 703.0,
+          "selected_prediction": 655.7462759408
+        },
+        {
+          "origin": "2024-09",
+          "actual_next_12m": 520.0,
+          "persistence": 726.0,
+          "selected_prediction": 733.9690195524
+        },
+        {
+          "origin": "2024-10",
+          "actual_next_12m": 466.0,
+          "persistence": 808.0,
+          "selected_prediction": 715.6198779619
+        },
+        {
+          "origin": "2024-11",
+          "actual_next_12m": 417.0,
+          "persistence": 872.0,
+          "selected_prediction": 639.3653104996
+        },
+        {
+          "origin": "2024-12",
+          "actual_next_12m": 360.0,
+          "persistence": 938.0,
+          "selected_prediction": 599.9406418722
+        }
+      ],
+      "notes": "Döngü 25 daha önce incelendi; örtüşen hedef pencereleri bağımsız değildir. Orijinal 11C ile tam veri eşleştirmesi yapılmadı."
     }
   ]
 }
