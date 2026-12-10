@@ -42,4 +42,5 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
       - name: Check completeness
-        run: python -c "import json; d=json.load(open('archive-output/manifest.json')); assert d['status']=='candidate_complete', 'Incomplete source retrieval: inspect manifest artifact'"
+        run: |
+          python -c "import json; d=json.load(open('archive-output/manifest.json')); assert d['status']=='candidate_complete', 'Incomplete source retrieval: inspect manifest artifact'"
