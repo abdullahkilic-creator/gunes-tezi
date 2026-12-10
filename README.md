@@ -52,6 +52,7 @@ data/        tez_verisi.json: sitedeki tüm grafik ve sayıların kaynağı (07 
 | `13_dst_ve_yarikure` | Geçici Dst'nin bağımsız Kp ile denetimi; döngüler arası fırtına sonuçlarının Kp (G2, G3) ile tekrarı; patlamaların kuzey–güney yarıküre asimetrisi, SILSO yarıküre leke sayısıyla karşılaştırma ve fırtına olasılığına etkisi |
 | `14_sep` | Güneş proton olayları (NOAA listesi, 1976–): döngülere göre 1000 leke başına oran (D21–D25), patlama sınıfı, CME ve kaynak boylamına göre SEP olasılığı, lojistik regresyon, proton akısını belirleyen etkenler |
 | `15_sep_ve_konum` | NOAA proton olayı listesinin NCEI güncel kopyası (1976–2026) ile D25 dahil döngü karşılaştırması (OMNI2 proton akısı yalnızca tanı); eksik patlama konumlarını NOAA bölge numarası ve diferansiyel dönüşle tamamlama; D25 dahil döngü karşılaştırması, yarıküre asimetrisi ve batı/doğu–SEP |
+| `16_donki_3b_cme` | NASA DONKI 3B CME çözümlemeleri (2010–2025): izdüşüm etkisi, 3B hızla varış süresi, Dünya'ya açısal uzaklık ve fırtına şiddeti, Dünya'ya yönelik CME'lerin sonuçları |
 
 ## Çalıştırma
 
