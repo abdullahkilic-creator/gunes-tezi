@@ -1,0 +1,41 @@
+name: Event Catalogs - CME ICME SIR geomagnetic sources
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/collect_event_catalogs.py'
+      - '.github/workflows/event-catalogs.yml'
+permissions:
+  contents: write
+concurrency:
+  group: event-catalogs-main
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python scripts/collect_event_catalogs.py --out event-catalog-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: event-catalogs-${{ github.run_id }}
+          path: event-catalog-output/
+          retention-days: 30
+      - name: Save source availability manifest
+        run: |
+          mkdir -p research/data/event-catalogs
+          cp event-catalog-output/manifest.json research/data/event-catalogs/manifest.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/data/event-catalogs/manifest.json
+          git diff --cached --quiet || git commit -m 'data: record event catalog retrieval status'
+          git push origin HEAD:main
+      - name: Flag unavailable sources
+        run: |
+          python -c "import json; d=json.load(open('event-catalog-output/manifest.json')); assert d['successful_sources']==d['attempted_sources'], 'Partial retrieval; inspect saved manifest and artifact'"
