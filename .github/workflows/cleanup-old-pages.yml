@@ -1,0 +1,34 @@
+name: Remove superseded Pages runs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cleanup-old-pages.yml'
+permissions:
+  actions: write
+  contents: read
+jobs:
+  cleanup:
+    if: github.repository == 'abdullahkilic-creator/gunes-tezi' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Check successful replacement and delete only selected old deployments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="repos/$GITHUB_REPOSITORY/actions/runs"
+          gh api "$base/48677224451" | jq -e '.name == "pages build and deployment" and .run_number == 21 and .conclusion == "success"' >/dev/null
+          while read -r id number sha conclusion artifact; do
+            gh api "$base/$id" | jq -e --argjson id "$id" --argjson number "$number" --arg sha "$sha" --arg conclusion "$conclusion" '.id == $id and .name == "pages build and deployment" and .run_number == $number and .head_sha == $sha and .status == "completed" and .conclusion == $conclusion' >/dev/null
+            gh api "$base/$id/artifacts?per_page=100" | jq -e --argjson artifact "$artifact" '.total_count == 1 and .artifacts[0].name == "github-pages" and .artifacts[0].id == $artifact' >/dev/null
+            gh api --method DELETE "$base/$id"
+            echo "Removed obsolete Pages run #$number."
+          done <<'TARGETS'
+          48677106575 20 55dcc68b4bb5a2df2c975c160bef271bb78bc3d1 failure 16468688622
+          48665417922 4 026292217a855cb4c7d4bcd9eac13cb3d84a7440 cancelled 16465325793
+          48665494762 5 b1d42417b43571172de52ba03c2693a8a1b32fc5 cancelled 16465365723
+          48669030558 11 8aafe005008bedec51d708d46b2eb2fb69833993 cancelled 16465702688
+          TARGETS
