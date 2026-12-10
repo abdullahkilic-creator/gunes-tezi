@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "status": "candidate_not_approved",
+  "source_commit": "0f72e07033e096832d853710c0ee6b23853411f2",
+  "period": [
+    "1996-01",
+    "2025-12"
+  ],
+  "months": 360,
+  "legacy_sha256": "ced0205443b5abb75a3a84eb0ea41759b927dec3aa8499788cc0003c1749c279",
+  "sources": {
+    "SN_m_tot_V2.0.csv": {
+      "url": "https://www.sidc.be/SILSO/DATA/SN_m_tot_V2.0.csv",
+      "sha256": "89f7a2e6044d4b5f50d1d5fad1a0987d971b3bef5861b8244586319d5bfc1e79",
+      "bytes": 126730,
+      "retrieved_utc": "2026-12-10T22:52:59.620330+00:00"
+    },
+    "omni2_1996.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_1996.dat",
+      "sha256": "943bf2cc51e483bd2cd7ea608e2938a4e7b2b0a76198d401d83ab7248545c059",
+      "bytes": 2881152,
+      "retrieved_utc": "2026-12-10T22:53:00.301298+00:00"
+    },
+    "omni2_1997.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_1997.dat",
+      "sha256": "98a68a0c41704384ddc587abf63153fe22aea9bf358787a5e649a938b53a34bd",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:00.973109+00:00"
+    },
+    "omni2_1998.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_1998.dat",
+      "sha256": "7816dfa8f587c3bafdc5c0bc72230e42f784dbd1d95c17828731cbe24eff93c1",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:01.768319+00:00"
+    },
+    "omni2_1999.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_1999.dat",
+      "sha256": "68d42e06f43e39093dd12513b34c07fe6be178aa783cedda834da519dbb1486c",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:02.455883+00:00"
+    },
+    "omni2_2000.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2000.dat",
+      "sha256": "f707f2c9fd3279839943e049b5eb6bf68a095d8caf9c47eb1a3ec39ef8768c66",
+      "bytes": 2881152,
+      "retrieved_utc": "2026-12-10T22:53:03.133930+00:00"
+    },
+    "omni2_2001.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2001.dat",
+      "sha256": "778393a58ba8e5c5ac677edae058670adeed029d0a38f0c44ffbd28fc8f74555",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:03.792177+00:00"
+    },
+    "omni2_2002.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2002.dat",
+      "sha256": "ad0316866abee6f17741e8940d02f8199570ce8a107e2cb45c2eff01972a560a",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:04.452286+00:00"
+    },
+    "omni2_2003.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2003.dat",
+      "sha256": "cb1fcee0f95af4c318b239617bbb46f6e41c811bdca8464cf397eb7fd2fb7fc9",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:05.110979+00:00"
+    },
+    "omni2_2004.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2004.dat",
+      "sha256": "5538ae44d3476bb84eb963d6892537a085a9707a296cd57d6a1960ea43f89b90",
+      "bytes": 2881152,
+      "retrieved_utc": "2026-12-10T22:53:05.766847+00:00"
+    },
+    "omni2_2005.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2005.dat",
+      "sha256": "9b99d08300d8e2a2cbeaeab073b2e0d83e31b5c925c0f465860430602ad07102",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:06.449854+00:00"
+    },
+    "omni2_2006.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2006.dat",
+      "sha256": "27db7ba84a0889b0438fd4428e26128a2235bcf9e30b2a77bf678fab531bf4ea",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:07.092769+00:00"
+    },
+    "omni2_2007.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2007.dat",
+      "sha256": "2bdae448301e6de3863e78643178628e3bcd39dee2aea111fe523d1e393217e7",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:07.735811+00:00"
+    },
+    "omni2_2008.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2008.dat",
+      "sha256": "3115c8f3c1d28eaca6a4ada84ca2f36865d36d2b2db1c4f8a4c4ba667ac1e274",
+      "bytes": 2881152,
+      "retrieved_utc": "2026-12-10T22:53:08.393532+00:00"
+    },
+    "omni2_2009.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2009.dat",
+      "sha256": "1b8e29b6fd31b6b187dbad5499367526c8b34744f87dcc5aaaedb47c9e50f651",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:09.088388+00:00"
+    },
+    "omni2_2010.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2010.dat",
+      "sha256": "5a70010684b553f740b95b31fb56d6ab99b0d545c6f02b11dd84141bbd8b60cb",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:09.742209+00:00"
+    },
+    "omni2_2011.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2011.dat",
+      "sha256": "9a93c0e8b563a8ca6ae9c76448d2140ad00574ef65abc7a6504fdad1c3a196ce",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:10.452498+00:00"
+    },
+    "omni2_2012.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2012.dat",
+      "sha256": "342612e8ed98fcc5952e4f33e3de92c657d6682728722716d68930b981f87faf",
+      "bytes": 2881152,
+      "retrieved_utc": "2026-12-10T22:53:11.097732+00:00"
+    },
+    "omni2_2013.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2013.dat",
+      "sha256": "46db595b661833960638cb1c44a9c90df55769907bdf1473ad5d9feb68e3d0d9",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:11.741434+00:00"
+    },
+    "omni2_2014.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2014.dat",
+      "sha256": "8078580877128e53904084bf22cd712b347deb33c8db5133876baa19be2f57c0",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:12.396726+00:00"
+    },
+    "omni2_2015.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2015.dat",
+      "sha256": "aaa291634e011715066ddcf59028e4db16d92495ebca88e4ac034edd1f0f4b19",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:13.038591+00:00"
+    },
+    "omni2_2016.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2016.dat",
+      "sha256": "9a2be4f3e975ff307fcfcca5fc1a5d4cb9f04942a0aae47d9c3529303b51c51e",
+      "bytes": 2881152,
+      "retrieved_utc": "2026-12-10T22:53:13.670437+00:00"
+    },
+    "omni2_2017.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2017.dat",
+      "sha256": "b53494bc4fa719da1a5e6914c93307d2c9cfa1fa77abb3883e5925bfc9e0b3bc",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:14.304662+00:00"
+    },
+    "omni2_2018.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2018.dat",
+      "sha256": "2f4b43cc5106d856a4765581eaf277f10506c002d72d927b21eca85776ae0b04",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:14.932514+00:00"
+    },
+    "omni2_2019.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2019.dat",
+      "sha256": "8f4e57f313687b4fb86865dbb2df06adf414c7e496b99893b86013d91744b48e",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:15.577191+00:00"
+    },
+    "omni2_2020.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2020.dat",
+      "sha256": "11c2de98f1fd1ebe0156ca36c439fd4063d28c95e3706ec8752e7f59eea41700",
+      "bytes": 2881152,
+      "retrieved_utc": "2026-12-10T22:53:16.214725+00:00"
+    },
+    "omni2_2021.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2021.dat",
+      "sha256": "c7a68a97abddd6842f26225b6ac5761cdb2f375aca2b5f53b752f7158ed2f211",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:16.848320+00:00"
+    },
+    "omni2_2022.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2022.dat",
+      "sha256": "413ac4895d24cab0af4861710c437f12efab44f3cd6c814a614815fa0f2c8d88",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:17.476779+00:00"
+    },
+    "omni2_2023.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2023.dat",
+      "sha256": "df74e09c22b126841835c0add8c46933b93118c33a1978f7e977f9488cf7d743",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:18.105761+00:00"
+    },
+    "omni2_2024.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2024.dat",
+      "sha256": "41f3b5891ce3f1220719d5c1ea808f3014f28a1704557d3363eefb5ee7c249b1",
+      "bytes": 2881152,
+      "retrieved_utc": "2026-12-10T22:53:18.741864+00:00"
+    },
+    "omni2_2025.dat": {
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2025.dat",
+      "sha256": "0c1cbad73ad812883a4c1ab49fbe30dda842d65efb89f5c0ea9f3447f9f52a5b",
+      "bytes": 2873280,
+      "retrieved_utc": "2026-12-10T22:53:19.381088+00:00"
+    }
+  },
+  "candidate_sha256": "7921991ee95f1b5d0f81b154f9a14b32f5f4cabdfa669b983d5786c526fbe2c0",
+  "missing_months": {
+    "sn": 0,
+    "sn_definitive": 0,
+    "dst_hour_coverage": 0,
+    "f107_mean_sfu_coverage": 0,
+    "f107_mean_sfu": 1,
+    "speed_mean_kms_coverage": 0,
+    "speed_mean_kms": 1,
+    "density_mean_cm3_coverage": 0,
+    "density_mean_cm3": 26,
+    "bz_south_fraction_coverage": 0,
+    "bz_south_fraction": 0,
+    "vbs_mean_coverage": 0,
+    "vbs_mean": 1,
+    "kp_mean_coverage": 0,
+    "kp_mean": 0,
+    "ap_mean_nt_coverage": 0,
+    "ap_mean_nt": 0,
+    "storm50_days_lower": 0,
+    "storm50_days_upper": 0,
+    "storm50_days_unknown": 0,
+    "storm50_days": 0,
+    "storm100_days_lower": 0,
+    "storm100_days_upper": 0,
+    "storm100_days_unknown": 0,
+    "storm100_days": 0,
+    "legacy_sn": 48,
+    "mx_legacy": 48,
+    "x_legacy": 48,
+    "legacy_storm50_days": 48,
+    "legacy_storm100_days": 48
+  },
+  "legacy_comparison": {
+    "sn": {
+      "compared_months": 312,
+      "different_months": 0,
+      "max_abs_difference": 0.0
+    },
+    "storm50_days": {
+      "compared_months": 312,
+      "different_months": 0,
+      "max_abs_difference": 0.0
+    },
+    "storm100_days": {
+      "compared_months": 312,
+      "different_months": 0,
+      "max_abs_difference": 0.0
+    }
+  },
+  "coverage_threshold": 0.9,
+  "flare_coverage": "2000–2025 legacy summary only; calibrated 1996–1999 unavailable",
+  "warning": "Retrospective sources; no real-time publication-vintage guarantee. Review source differences before modeling."
+}
