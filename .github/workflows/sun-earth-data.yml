@@ -1,0 +1,41 @@
+name: Sun-Earth Data - extended physical observations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build_sun_earth_dataset.py'
+      - 'tests/test_sun_earth_data.py'
+      - '.github/workflows/sun-earth-data.yml'
+permissions:
+  contents: write
+concurrency:
+  group: sun-earth-data-main
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements-lab.txt
+      - run: python -m unittest discover -s tests -p 'test_sun_earth_data.py'
+      - run: python scripts/build_sun_earth_dataset.py --out sun-earth-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sun-earth-data-${{ github.run_id }}
+          path: sun-earth-output/
+          retention-days: 30
+      - name: Store review-only monthly candidate
+        run: |
+          mkdir -p research/data/sun-earth/candidate
+          cp sun-earth-output/monthly.csv sun-earth-output/manifest.json sun-earth-output/yearly_hourly_coverage.csv research/data/sun-earth/candidate/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/data/sun-earth/candidate/
+          git diff --cached --quiet || git commit -m 'data: extended Sun-Earth candidate, not approved'
+          git push origin HEAD:main
