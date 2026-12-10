@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_commit": "5cda4a3f85a62db1a9f468f44efb14995f04717d",
+  "source_blob": "5d91a8cc65155e5df20f8a993bb636bc5c592272",
+  "source": "data/tez_verisi.json / aylik",
+  "period": [
+    "2000-01",
+    "2025-12"
+  ],
+  "months": 312,
+  "counts": {
+    "mx": 6282,
+    "x": 400,
+    "dst_le_50_days": 969,
+    "dst_le_100_days": 170
+  },
+  "zero_months": {
+    "mx": 91,
+    "dst_le_100_days": 232
+  },
+  "checks": {
+    "calendar": true,
+    "lengths": true,
+    "finite": true,
+    "nonnegativeCounts": true,
+    "nonnegativeSn": true,
+    "nestedEvents": true,
+    "nestedStormDays": true,
+    "calendarBounds": true
+  },
+  "limitations": [
+    "Aylık özet kontrolleri; ham saatlik ölçüm kapsaması bilinmiyor.",
+    "1996–1999 kalibre patlamaları bu dosyada yok.",
+    "Geriye dönük düzeltilmiş değerler; gerçek zamanlı veri sürümleri ile eşdeğer kabul edilmez."
+  ]
+}
