@@ -4,8 +4,11 @@
 
 2000–2025 döneminde güneş aktivitesinin nasıl değiştiğini ve bu aktivitenin Dünya'daki jeomanyetik fırtınalara nasıl yansıdığını GOES X-ışını, SILSO güneş lekesi ve NASA OMNI2 verileriyle inceleyen zaman serisi analizi.
 
-- **Tez sitesi:** https://tunahandv.github.io/gunes-tezi/
-- **Proje defteri** (kararlar, bulgular, yol haritası): https://tunahandv.github.io/gunes-tezi/proje-defteri.html
+> **Geliştirme kopyası:** Bu depo, Tunahan İnci'nin [orijinal tez deposunun](https://github.com/tunahandv/gunes-tezi) fork'udur. Mevcut analizler ve yazar bilgisi korunur; bu kopyada yeni tahmin modelleri ve bağımsız doğrulama deneyleri geliştirilir.
+
+- **Geliştirme sitesi:** https://abdullahkilic-creator.github.io/gunes-tezi/
+- **Proje defteri** (kararlar, bulgular, yol haritası): https://abdullahkilic-creator.github.io/gunes-tezi/proje-defteri.html
+- **Orijinal tez sitesi:** https://tunahandv.github.io/gunes-tezi/
 
 ## Araştırma soruları
 
