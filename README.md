@@ -15,9 +15,9 @@
 | | Soru | Durum |
 |---|---|---|
 | S1 | Patlama sayısı ve şiddeti döngüden döngüye nasıl değişiyor? | Sonuç var |
-| S2 | Leke sayısıyla patlamalar ve fırtınalar arasında gecikme var mı? | Ön çalışma |
-| S3 | Patlama büyüklükleri güç yasasına uyuyor mu? | Sırada |
-| S4 | SARIMA, Prophet ve LSTM basit referans modelleri geçebiliyor mu? | Sırada |
+| S2 | Leke sayısıyla patlamalar ve fırtınalar arasında gecikme var mı? | 08: anlamlılık testleri mevcut; nedensellik iddiası yok |
+| S3 | Patlama büyüklükleri güç yasasına uyuyor mu? | 09–10: döngü bazında güç yasası ve duyarlılık analizleri mevcut |
+| S4 | SARIMA, Prophet ve LSTM basit referans modelleri geçebiliyor mu? | Tarihsel deneyler mevcut; bazı hedeflerde referans geçilemiyor |
 | S5 | Büyük patlamalardan sonra fırtına olasılığı ne kadar artıyor? | Sonuç var |
 
 ## Öne çıkan bulgular
@@ -77,10 +77,12 @@ Kullanılan başlıca kütüphaneler: `pandas`, `numpy`, `matplotlib`, `xarray`,
 ## Sıradaki adımlar
 
 1. ~~Danışmana sunum ve konu onayı~~ (onaylandı)
-2. Anlamlılık testleri (08 defteri)
-3. S3: döngü bazında güç yasası üssü (arka planı çıkarılmış akılarla)
-4. S4: SARIMA, Prophet ve LSTM; zamana göre ayrılmış test, basit referans modellerle karşılaştırma
-5. SOHO/LASCO CME kataloğunun eklenmesi ve S5'in CME üzerinden tekrarı
+2. 08–10 sonuçlarının, örneklem büyüklüklerinin ve güç yasası duyarlılıklarının yeniden doğrulanması.
+3. 11B/11C tahmin aralıklarının bağımsız zamansal kalibrasyonu; fırtına gününde referansın gerisinde kalan 11C sonucu açıkça raporlanır.
+4. 12 risk modelinin aynı hedef ve dönemlerde tarihsel doğrulanması.
+5. ICME ilişkilendirmesi, halo CME izdüşümü ve Dst/SYM-H duyarlılığı.
+
+Bilimsel kabul koşulları: [kritik kapılar](research/critical-research-gates.md), [protokol](research/protocol-v1.md), [yol haritası](research/ROADMAP.md). Retrospektif deneyler operasyonel tahmin değildir; mevcut tahmin bantları kalibre edilmiş kabul edilmez.
 
 ## Model laboratuvarı (geliştirme)
 
