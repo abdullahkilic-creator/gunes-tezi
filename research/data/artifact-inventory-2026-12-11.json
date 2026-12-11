@@ -481,7 +481,7 @@
       "backup_status": "size_and_sha256_verified"
     }
   ],
-  "original_snapshot_backup_status": "not_backed_up",
+  "original_snapshot_backup_status": "partially_verified_pending_split_archive_reassembly",
   "backup_reconciliation": {
     "date": "2026-12-11",
     "scope": "Refreshed 43-artifact snapshot; 70 API records returned, 27 github-pages excluded, no expired artifacts.",
