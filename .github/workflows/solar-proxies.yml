@@ -1,0 +1,54 @@
+name: Solar proxies and CME observation coverage
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/collect_solar_proxies.py'
+      - 'scripts/extract_omni_additional_v2.py'
+      - '.github/workflows/solar-proxies.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [proxies, gaps]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Collect raw candidates
+        timeout-minutes: 30
+        run: python scripts/collect_solar_proxies.py --group "${{ matrix.group }}" --out proxy-output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: solar-${{ matrix.group }}
+          path: proxy-output/
+          retention-days: 30
+  omni-repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install numpy==2.3.5 pandas==2.2.3
+      - name: Read existing archive with legacy optional-column support
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16466001421/zip" > original-omni.zip
+          python scripts/extract_omni_additional_v2.py --zip original-omni.zip --out omni-extra
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omni-additional-variables-v2
+          path: omni-extra/
+          retention-days: 30

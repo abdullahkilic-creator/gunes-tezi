@@ -1,0 +1,14 @@
+# Solar proxies and observation coverage (2026-12-11)
+
+Acquisition candidates, not approved model inputs.
+- LASP LISIRD official dataset IDs: bremen_composite_mgii (1978+), cls_radio_flux_adjusted_f15/f30/f8/f32 (1951+). See https://lasp.colorado.edu/lisird/latis/dap/ and https://lasp.colorado.edu/lisird/data/. Keep metadata, measured versus reconstructed/interpolated flags, quality and source vintages.
+- NAOJ Toyokawa/Nobeyama daily radio flux (1951+): https://solar.nro.nao.ac.jp/norp/ ; Shimojo & Iwai (2022), DOI 10.1002/gdj3.165. Original Earth-distance flux; compare separately with 1-AU adjusted series, not duplicate independent measurements. Respect data use policy.
+- IGRF14 official NOAA coefficients https://www.ngdc.noaa.gov/IAGA/vmod/coeffs/igrf14coeffs.txt (IAGA, finalized November 2024). Field geometry model rather than storm observations. Retrospective reconstruction not an as-issued historical forecast.
+- HELCATS HICAT/HIGeoCAT V06: https://www.helcats-fp7.eu/catalogues/wp2_cat.html and https://www.helcats-fp7.eu/catalogues/wp3_cat.html. Retain observation-quality flags, track availability, spacecraft and fit assumptions. Catalog currently includes 2026; restrict research rows to 2025 cutoff. Derived kinematics are not direct observations.
+- NASA CME Scoreboard official closed-event predictions endpoint https://ccmc.gsfc.nasa.gov/CMESB-Earth/WS/get/predictions. See https://ccmc.gsfc.nasa.gov/scoreboards/cme/earth/. Evaluation only, verify submission timestamps and selection bias; not an all-CME negative sample.
+- NASA LASCO C2 downtime: https://cdaw.gsfc.nasa.gov/CME_list/catalog_description.htm ; monthly link path verified from January 2025 catalog. Attempt all 360 months in 1996–2025. Gaps >=3h listed; shorter gaps not represented; missing or empty files cannot be interpreted as continuous observing coverage. Preserve raw records before parsing start/end dates.
+- SYM-H/ASY-H and related indices are already present in the 5-min OMNI archive (NASA documentation https://omniweb.gsfc.nasa.gov/html/omni_min_data.html ; words 41–44). No duplicate download. Extract during quality review, retaining provisional status. 
+- NSO GONG/SOLIS synoptic maps and Kitt Peak historical magnetic maps: https://nso.edu/data/nisp-data/synoptic-maps/ and https://nso.edu/data/historical-archive/. **Pending** selection of magnetic map product, calibrated format, storage and observation/publication timestamps; not downloaded in this job. 
+- OMNI additional variable extraction v2: prior run failed because historical files had 55 rather than 56 columns. Source hash verification retained; accept only known widths 55/56/57 and represent absent appended columns as missing, not zero. This targeted retry does not restart other archive downloads.
+
+Raw artifacts expire after 30 days. Partial acquisition is preserved; consult manifests. No site result or model changes.
