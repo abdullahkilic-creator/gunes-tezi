@@ -5,7 +5,7 @@
   "scope": "Unexpired Actions artifacts excluding github-pages, including diagnostics and duplicate manifests. Refreshed snapshot; subsequent runs may add more.",
   "artifact_count": 43,
   "total_compressed_bytes": 727042786,
-  "backup_status": "partially_verified_pending_split_archive_reassembly",
+  "backup_status": "all_snapshot_artifacts_size_and_sha256_verified",
   "artifacts": [
     {
       "id": 16473356785,
@@ -115,7 +115,7 @@
       "created_at": "2026-12-11T00:15:34Z",
       "expires_at": "2027-01-10T00:15:25Z",
       "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301",
-      "backup_status": "six_parts_and_manifest_verified_reassembly_pending"
+      "backup_status": "split_parts_and_reassembled_archive_size_sha256_crc_verified"
     },
     {
       "id": 16471669460,
@@ -481,34 +481,48 @@
       "backup_status": "size_and_sha256_verified"
     }
   ],
-  "original_snapshot_backup_status": "partially_verified_pending_split_archive_reassembly",
+  "original_snapshot_backup_status": "all_snapshot_artifacts_size_and_sha256_verified",
   "backup_reconciliation": {
     "date": "2026-12-11",
-    "scope": "Refreshed 43-artifact snapshot; 70 API records returned, 27 github-pages excluded, no expired artifacts.",
+    "scope": "Reconciled 43-artifact snapshot; 72 API records returned, 29 github-pages excluded, 0 expired artifacts.",
     "artifact_count": 43,
     "total_compressed_bytes": 727042786,
-    "complete_archive_sha256_matches": 42,
+    "complete_archive_sha256_matches": 43,
     "split_archive_count": 1,
     "split_parts_sha256_matches": 6,
     "split_archive_original_digest_matches_manifest": true,
-    "split_archive_reassembly_verified": false,
+    "split_archive_reassembly_verified": true,
     "storage": "Private user-controlled Google Drive archive; access details kept private.",
-    "method": "Drive file metadata size and SHA-256 compared with GitHub artifact digest; split part sizes and SHA-256 compared with parts manifest. Reassembled archive digest not yet checked. No acquisition histories deleted.",
+    "method": "Drive size and SHA-256 metadata compared with GitHub digests for 42 intact ZIPs; six split parts downloaded and independently hashed; full reconstructed ZIP size, SHA-256 and CRC checks passed for the remaining archive. No acquisition histories deleted.",
     "original_snapshot": {
       "artifact_count": 37,
       "total_compressed_bytes": 679757936,
-      "complete_archive_sha256_matches": 36,
+      "complete_archive_sha256_matches": 37,
       "split_archive_count": 1,
       "split_parts_sha256_matches": 6,
-      "split_archive_reassembly_verified": false
+      "split_archive_reassembly_verified": true
     },
     "additional_artifacts": {
       "count": 6,
       "total_compressed_bytes": 47284850,
       "size_and_sha256_matches": 6
     },
-    "api_total_count": 70,
-    "excluded_github_pages_count": 27,
-    "expired_count": 0
+    "api_total_count": 72,
+    "excluded_github_pages_count": 29,
+    "expired_count": 0,
+    "previous_api_snapshot": {
+      "api_total_count": 70,
+      "excluded_github_pages_count": 27,
+      "artifact_count": 43
+    },
+    "split_archive_reassembly": {
+      "artifact_id": 16471702718,
+      "bytes": 228604393,
+      "sha256": "sha256:d7194ade4da0eff53248749d8c3f6a6e39ad9de1563a346b67df6a60fdde1804",
+      "parts_verified": 6,
+      "zip_entries": 861,
+      "zip_crc_passed": true,
+      "method": "Downloaded all six Drive parts, verified each against its manifest, concatenated numerically, verified reconstructed bytes and SHA-256 against GitHub digest, then tested all ZIP entries using Python zipfile.testzip()."
+    }
   }
 }
