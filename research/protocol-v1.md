@@ -1,6 +1,6 @@
-# Ortak tahmin protokolü — v0.1 taslak
+# Ortak tahmin protokolü — v1.0
 
-Bu protokol **öneridir**, yeni modeller değerlendirilmeden önce sabitlenmelidir.
+Bu sürüm yeni deneyler için önceden belirlenmiş değerlendirme protokolüdür. Değişiklikler yeni sürüm ve deney kimliği gerektirir. Veri kabul kapıları açıkken üretim modeli eğitilmez. Yazarların bilimsel gözden geçirmesi ve uygulama testleri beklenmektedir.
 
 - Ay sonu tahmin başlangıcı; hedef sonraki 1, 3, 6, 12 ayın M+X sayısı veya Dst≤−100 nT gün sayısı. Son 12 ay toplamının tekrarı 12 aylık referans, diğer ufuklarda son H ay toplamı. Ayrıca geçmiş eğitim dönemi klimatolojisi ve uygun döngü-faz referansı.
 - Dönem sınırları: eğitim hedefi son ayı ≤ 2008-11; doğrulama başlangıçları 2008-11 sonrası, hedef sonu ≤ 2019-11; son eğitim hedefleri ≤ 2019-11; tarihsel değerlendirme başlangıçları 2019-11 sonrası, hedef sonu ≤ 2025-12. Sınır aylarının kullanımı 17 defterindeki dahil etme kurallarıyla aynı: başlangıç sınır ayı dahil, hedef başlangıçtan bir ay sonra. Hedeflerin sınırı aşmadığı kodla doğrulanır. Eksik hedef ayı içeren toplam değerlendirilmez.
@@ -11,3 +11,10 @@ Bu protokol **öneridir**, yeni modeller değerlendirilmeden önce sabitlenmelid
 - Olay olasılığı: ayrı hedef ve ufuk, Brier score/skill, reliability diagram, PR-AUC, precision/recall ve örnek sayısı. Eşik yalnız doğrulamada seçilir.
 - Döngü 25 önceki deneylerde görüldü: sonraki deneyler keşifsel tarihsel değerlendirmedir. Kör test veya yeni operasyonel performans iddiası için ileriye dönük sabit tahmin arşivi ve bağımsız veri gerekir.
 - Her deney: veri hash, commit, özellikler, kod sürümü, seçilen model, kullanılan dönem/başlangıçlar, metrikler ve sınırlılıklar. Başarısız deneyler de kaydedilir.
+
+## Kalibrasyon ve kabul kuralları
+- Her hedef ve ufuk için 2008-11–2019-11 doğrulama döneminin ilk kısmı model seçimi, son kısmı kalibrasyon için ayrılır: seçim hedef sonu ≤ 2015-12; kalibrasyon başlangıcı ≥ 2015-12 ve hedef sonu ≤ 2019-11. Sınırı aşan etiketler hariç tutulur. Kalibrasyon artıkları model seçiminde kullanılmaz. Kalibrasyon ve test boyunca model sabit kalır.
+- Nominal %80 bant için kalibrasyon mutlak artıklarının sonlu örneklem düzeltilmiş %80 sıralı istatistiği kullanılır; n ve sıra numarası raporlanır. Zamansal bağımlılık nedeniyle dağılımdan bağımsız kapsama garantisi iddia edilmez. Sayım alt sınırı sıfıra kırpılır; sınırlar dışa yuvarlanır.
+- Interval score: (U-L)+10 max(L-y,0)+10 max(y-U,0). Kapsama, genişlik ve interval score aynı başlangıçlarda raporlanır. Hareketli blok bootstrap blok uzunluğu en az H ay; 2H duyarlılık analizi, 2000 tekrar, seed 42. Küçük örneklemde sonuç keşifseldir.
+- Birincil karşılaştırma MAE ve MAE skill; WAPE ve 100−WAPE ayrı isimlerle raporlanır. Referansı geçmeyen modeller açıkça belirtilir. Model seçimi tarihsel test sonucuna göre değiştirilmez.
+- İç içe olay sayıları aynı örnekleme yolundan üretilir: X10 ≤ X ≤ M+X; Dst≤−250 günleri ≤ Dst≤−100 günleri. Yıllık dönemler, hedef tanımı ve ortalama/medyan ayrımı açıkça raporlanır.
