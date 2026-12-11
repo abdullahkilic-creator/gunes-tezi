@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-11",
-  "source_commit": "63b3769da7afeb04652fbf6cdf1a799f953d1949",
-  "scope": "Retrospective research; public aggregate summaries of 16 private archived packages. ZIP CRC checked. Not a new independent test.",
+  "source_commit": "109f0485b9a17140966762c455d2cee3afae819a",
+  "scope": "Retrospective research; public aggregate summaries of 17 private archived packages. ZIP CRC checked. Not a new independent test.",
   "phases": [
     {
       "id": 1,
@@ -178,7 +178,20 @@
       "archive": "quality_phase16_original_goes_audit.zip",
       "sha256": "66ca11c841c204ced198418bce6fb4ac49f5c1a93d5290e996d0ac100e684d41",
       "status": "archived_research",
-      "approval": "not_operationally_approved"
+      "approval": "not_operationally_approved",
+      "report": "research/phase16-original-goes-audit.md"
+    },
+    {
+      "id": 17,
+      "title": "XRS-B geçerli dakika gözlem kapsamı",
+      "type": "data",
+      "result": "GOES-10/14 ortak 12 gün: 24/24 dosya boyut ve SHA-256 eşleşmesi; 17.179/17.280 benzersiz dakika (%99,42) en az bir geçerli gözlem, 101 eksik dakika.",
+      "limitation": "2009 tarihli seçilmiş örneklem, 1996–1999'u kapsamıyor. En uzun ortak ölçüm boşluğu 93 dakika; 2025 yeniden işlenmiş sürümleri tarihsel as-of verisi değildir.",
+      "archive": "quality_phase17_xrs_exposure_pilot.zip",
+      "sha256": "bbb3a018e0a124310c17ad09a4385205e0e6e22e4c63d28fd0b5d8db0d1f8534",
+      "status": "archived_research",
+      "approval": "not_operationally_approved",
+      "report": "research/phase17-xrs-exposure-pilot.md"
     }
   ],
   "inventory": {
@@ -207,7 +220,7 @@
     {
       "name": "Gözlem kapsamı ve tarihsel veri sürümleri",
       "status": "open",
-      "detail": "1996–1999 eğitim adayında 48 ay null; sıfır tespit, tam kapsama anlamına gelmez."
+      "detail": "2009 örnekleminde %99,42 birleşik geçerli dakika, ancak 1996–1999 gözlem kapsamı doğrulanmadı. 48 eğitim ayı null; 2025 yeniden işlenmiş sürümler geçmiş tahmin başlangıçlarında mevcut değildi."
     },
     {
       "name": "Zamansal protokol ve bağımsız test",

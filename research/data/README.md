@@ -25,3 +25,6 @@ python scripts/build_research_dataset.py --out research-output
 - `legacy_storm50_days`, `legacy_storm100_days`: karşılaştırma için orijinal aylık değerler.
 
 **Aday veri**: retrospektif; operasyonel yayın gecikmeleri henüz modellenmedi. Hiçbir merkezlenmiş düzgünleştirilmiş seri özellik olarak eklenmez. Eğitim/normalizasyon/imputasyon bu aşamada yapılmaz.
+
+## Gözlem kapsamı — Aşama 17
+[GOES XRS-B dakika denetimi](../phase17-xrs-exposure-pilot.md) 2009'da 12 ortak günde 24 ham dosya üzerinde yürütüldü. 17.280 benzersiz dakikanın 17.179'unda en az bir geçerli XRS-B gözlemi var; 101 dakika eksik. Kapsam günlük dosya listesi yerine kalite bayrakları, akı geçerlilik aralığı, örnek sayısı ve UTC zaman ızgarasıyla ölçüldü. Örneklem 1996–1999'u kapsamıyor. NOAA bilimsel veri sürüm tarihleri 2025 olduğundan geçmişteki operasyonel veri erişimi ayrı doğrulanmalıdır. Mevcut eğitim adayında 48 ay null kalır.
