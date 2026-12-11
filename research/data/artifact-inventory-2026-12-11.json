@@ -2,11 +2,44 @@
   "snapshot_date": "2026-12-11",
   "repository": "abdullahkilic-creator/gunes-tezi",
   "complete_api_listing": true,
-  "scope": "Unexpired Actions artifacts excluding github-pages, including diagnostics and duplicate manifests. Snapshot only; active runs can add more.",
-  "artifact_count": 37,
-  "total_compressed_bytes": 679757936,
-  "backup_status": "durable_private_drive_copies_verified",
+  "scope": "Unexpired Actions artifacts excluding github-pages, including diagnostics and duplicate manifests. Refreshed snapshot; subsequent runs may add more.",
+  "artifact_count": 43,
+  "total_compressed_bytes": 727042786,
+  "backup_status": "partially_verified_pending_split_archive_reassembly",
   "artifacts": [
+    {
+      "id": 16473356785,
+      "name": "manifest-daypre-2013-2025",
+      "run_id": 48670394934,
+      "size_in_bytes": 198337,
+      "digest": "sha256:3000cd082de440707d6596e6ba5dbd808879a05d251b9a47f180e8fe335c18ee",
+      "created_at": "2026-12-11T00:41:06Z",
+      "expires_at": "2027-03-10T23:14:21Z",
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
+    },
+    {
+      "id": 16473123788,
+      "name": "records-daypre-2013-2025",
+      "run_id": 48670394934,
+      "size_in_bytes": 2683108,
+      "digest": "sha256:bbffe96fa59afe95a1e0d1f9f2e6c311c7d4b556f10b8aab02a1bba6c61f7c91",
+      "created_at": "2026-12-11T00:41:08Z",
+      "expires_at": "2027-01-10T00:41:06Z",
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
+    },
+    {
+      "id": 16472933935,
+      "name": "calibrated-flare-rebuild-candidate",
+      "run_id": 48683354299,
+      "size_in_bytes": 42070566,
+      "digest": "sha256:06bb690f28602a424999684b70d35409f9d24a764e22f649047cd1b8509f2d74",
+      "created_at": "2026-12-11T00:40:09Z",
+      "expires_at": "2027-01-10T00:40:04Z",
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48683354299",
+      "backup_status": "size_and_sha256_verified"
+    },
     {
       "id": 16472230029,
       "name": "manifest-solar_region_summaries-2006-2015",
@@ -27,6 +60,17 @@
       "created_at": "2026-12-11T00:15:55Z",
       "expires_at": "2027-01-10T00:15:53Z",
       "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
+    },
+    {
+      "id": 16471904058,
+      "name": "published-hour_dst",
+      "run_id": 48680678875,
+      "size_in_bytes": 2277440,
+      "digest": "sha256:73dc1174b7d6667b603209e9c252c822b029ca68c5a92bf397b38b5256103322",
+      "created_at": "2026-12-11T00:22:18Z",
+      "expires_at": "2027-01-10T00:22:17Z",
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48680678875",
       "backup_status": "size_and_sha256_verified"
     },
     {
@@ -52,6 +96,17 @@
       "backup_status": "size_and_sha256_verified"
     },
     {
+      "id": 16471789909,
+      "name": "solar-gaps",
+      "run_id": 48678715543,
+      "size_in_bytes": 51971,
+      "digest": "sha256:882ba9118a44e35acf7fb7d872819255536fc843d826341a8130feccf9ee5864",
+      "created_at": "2026-12-11T00:27:29Z",
+      "expires_at": "2027-01-10T00:27:28Z",
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678715543",
+      "backup_status": "size_and_sha256_verified"
+    },
+    {
       "id": 16471702718,
       "name": "additional-mcintosh-classic",
       "run_id": 48678053301,
@@ -61,6 +116,17 @@
       "expires_at": "2027-01-10T00:15:25Z",
       "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301",
       "backup_status": "six_parts_and_manifest_verified_reassembly_pending"
+    },
+    {
+      "id": 16471669460,
+      "name": "published-metadata",
+      "run_id": 48680678875,
+      "size_in_bytes": 3428,
+      "digest": "sha256:555edc4d617270f4b57863ef39ac280c6d460de4faa6cc43764a72b75ecfe243",
+      "created_at": "2026-12-11T00:21:57Z",
+      "expires_at": "2027-01-10T00:21:56Z",
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48680678875",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471656463,
@@ -418,15 +484,31 @@
   "original_snapshot_backup_status": "not_backed_up",
   "backup_reconciliation": {
     "date": "2026-12-11",
-    "scope": "Original 37 artifact snapshot only; subsequent artifacts require separate inventory.",
-    "artifact_count": 37,
-    "total_compressed_bytes": 679757936,
-    "complete_archive_sha256_matches": 36,
+    "scope": "Refreshed 43-artifact snapshot; 70 API records returned, 27 github-pages excluded, no expired artifacts.",
+    "artifact_count": 43,
+    "total_compressed_bytes": 727042786,
+    "complete_archive_sha256_matches": 42,
     "split_archive_count": 1,
     "split_parts_sha256_matches": 6,
     "split_archive_original_digest_matches_manifest": true,
     "split_archive_reassembly_verified": false,
     "storage": "Private user-controlled Google Drive archive; access details kept private.",
-    "method": "Drive file metadata size and SHA-256 compared with GitHub snapshot; split part sizes and SHA-256 compared with parts manifest. No deletion of acquisition histories."
+    "method": "Drive file metadata size and SHA-256 compared with GitHub artifact digest; split part sizes and SHA-256 compared with parts manifest. Reassembled archive digest not yet checked. No acquisition histories deleted.",
+    "original_snapshot": {
+      "artifact_count": 37,
+      "total_compressed_bytes": 679757936,
+      "complete_archive_sha256_matches": 36,
+      "split_archive_count": 1,
+      "split_parts_sha256_matches": 6,
+      "split_archive_reassembly_verified": false
+    },
+    "additional_artifacts": {
+      "count": 6,
+      "total_compressed_bytes": 47284850,
+      "size_and_sha256_matches": 6
+    },
+    "api_total_count": 70,
+    "excluded_github_pages_count": 27,
+    "expired_count": 0
   }
 }
