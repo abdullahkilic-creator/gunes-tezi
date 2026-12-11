@@ -1,0 +1,34 @@
+name: Targeted research source repair and gap audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/repair_source_gaps.py'
+      - '.github/workflows/targeted-source-repair.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  repair:
+    if: github.repository == 'abdullahkilic-creator/gunes-tezi' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify preserved CATCH and retry only affected sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16469268482/zip" > preserved-catch.zip
+          python scripts/repair_source_gaps.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-source-repair-results
+          path: targeted-repair/
+          retention-days: 90
+          if-no-files-found: warn
