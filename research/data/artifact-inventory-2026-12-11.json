@@ -5,7 +5,7 @@
   "scope": "Unexpired Actions artifacts excluding github-pages, including diagnostics and duplicate manifests. Snapshot only; active runs can add more.",
   "artifact_count": 37,
   "total_compressed_bytes": 679757936,
-  "backup_status": "not_backed_up",
+  "backup_status": "durable_private_drive_copies_verified",
   "artifacts": [
     {
       "id": 16472230029,
@@ -15,7 +15,8 @@
       "digest": "sha256:1e9880c63b6f15332737c678e0c7bd9eed1e63a445f9b20ef2c06cd86047f148",
       "created_at": "2026-12-11T00:10:02Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471997285,
@@ -25,7 +26,8 @@
       "digest": "sha256:cd51463dfc5467e13a34ce7f25edd2a041510bff858deb1cda7670fe97abca57",
       "created_at": "2026-12-11T00:15:55Z",
       "expires_at": "2027-01-10T00:15:53Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471897287,
@@ -35,7 +37,8 @@
       "digest": "sha256:4034fb64cd4fff97a38a64a9fb71277a51d6291f6eb2623aa06094a5ba763924",
       "created_at": "2026-12-11T00:15:52Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471866395,
@@ -45,7 +48,8 @@
       "digest": "sha256:7800133d04e7c10ec5efc025abfd07c13e1429ce2586aa5fbc31a95c70c46074",
       "created_at": "2026-12-11T00:11:37Z",
       "expires_at": "2027-01-10T00:11:35Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471702718,
@@ -55,7 +59,8 @@
       "digest": "sha256:d7194ade4da0eff53248749d8c3f6a6e39ad9de1563a346b67df6a60fdde1804",
       "created_at": "2026-12-11T00:15:34Z",
       "expires_at": "2027-01-10T00:15:25Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301",
+      "backup_status": "six_parts_and_manifest_verified_reassembly_pending"
     },
     {
       "id": 16471656463,
@@ -65,7 +70,8 @@
       "digest": "sha256:b7b2eef1bd035b99cf4c6dac5ad04a788a9d1afcae79cebbcd856f5895201b00",
       "created_at": "2026-12-11T00:20:46Z",
       "expires_at": "2027-01-10T00:20:44Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48680678875"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48680678875",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471645548,
@@ -75,7 +81,8 @@
       "digest": "sha256:b650081503780893c903af1282b8db663e4a669f9ce9986a796fba3c52c3dad4",
       "created_at": "2026-12-11T00:13:48Z",
       "expires_at": "2027-03-11T00:13:27Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48679634378"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48679634378",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471395166,
@@ -85,7 +92,8 @@
       "digest": "sha256:a4fa39325324db28410f7b03a068e332b28a40a96ea3c1ca6c54f15ec33f861c",
       "created_at": "2026-12-11T00:03:36Z",
       "expires_at": "2027-01-10T00:03:34Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471341066,
@@ -95,7 +103,8 @@
       "digest": "sha256:aed856d16d2ee4c42a614f1ec8e86efe520a7a7b61ecf13cfd742249ed19a640",
       "created_at": "2026-12-11T00:08:34Z",
       "expires_at": "2027-01-10T00:08:33Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678715543"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678715543",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16471106066,
@@ -105,7 +114,8 @@
       "digest": "sha256:9d08dbae6c9e25338faf15d9517725d8ef6e53fdf97cd3cd6372d46079365516",
       "created_at": "2026-12-11T00:05:24Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16470991530,
@@ -115,7 +125,8 @@
       "digest": "sha256:dd4b9dc0ce5b8092989ff4dd2aa4f3f27c4e77c9274851ed2d42b761bbf695a6",
       "created_at": "2026-12-11T00:05:25Z",
       "expires_at": "2027-01-10T00:05:24Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16470969044,
@@ -125,7 +136,8 @@
       "digest": "sha256:863511d104e054769ffbed9b554b52f5ecd2a55d9017ba97d4f13e81442dae21",
       "created_at": "2026-12-11T00:21:40Z",
       "expires_at": "2027-01-10T00:21:38Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48680678875"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48680678875",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16470932130,
@@ -135,7 +147,8 @@
       "digest": "sha256:51aef6b8b82a0596acd7d705268648d4908e647fa4a3990e743ad47984fde459",
       "created_at": "2026-12-11T00:08:17Z",
       "expires_at": "2027-01-10T00:08:15Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678715543"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678715543",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16470927691,
@@ -145,7 +158,8 @@
       "digest": "sha256:ae18312e0a9fa1bc527512b3674eb3f5905329bb144c4dc2492c94071eb88756",
       "created_at": "2026-12-11T00:11:04Z",
       "expires_at": "2027-01-10T00:11:03Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16470712601,
@@ -155,7 +169,8 @@
       "digest": "sha256:8948c1c9c5becfc9b86867fabd1cfe5de5e54cb53fc82ef1296aab2bfe9f8f53",
       "created_at": "2026-12-11T00:10:06Z",
       "expires_at": "2027-01-10T00:10:03Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16470339338,
@@ -165,7 +180,8 @@
       "digest": "sha256:347d8d1faff78e704df3799a1426eab09e684adeaa75c52e02bfb2ff316aee35",
       "created_at": "2026-12-11T00:04:44Z",
       "expires_at": "2027-01-10T00:04:40Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16469833175,
@@ -175,7 +191,8 @@
       "digest": "sha256:7c515846f71e1b2483c6677593182f403378789429948e9741a34837629cf9c4",
       "created_at": "2026-12-11T00:12:28Z",
       "expires_at": "2027-01-10T00:12:27Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48678053301",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16469801106,
@@ -185,7 +202,8 @@
       "digest": "sha256:d666962064f614501c2fc324c88b5a2be396b070356b54bdbea3fa7053c515dd",
       "created_at": "2026-12-10T23:54:58Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16469268482,
@@ -195,7 +213,8 @@
       "digest": "sha256:a84eec7da49d212753b70d91887acd7fb5fef3d6ece8fdc9d3710935b015e5aa",
       "created_at": "2026-12-10T23:57:53Z",
       "expires_at": "2027-03-10T23:57:43Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48677225577"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48677225577",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16469195803,
@@ -205,7 +224,8 @@
       "digest": "sha256:9f03257dba13b36f7584cf92d464cd72face5c85218e252a3be97fe5afc79f2a",
       "created_at": "2026-12-10T23:34:23Z",
       "expires_at": "2027-01-09T23:34:22Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16469013238,
@@ -215,7 +235,8 @@
       "digest": "sha256:91eae6ba6af5aec675d2a56c084382600ef7aaf284e98a1eb1670caf8a24a3bc",
       "created_at": "2026-12-10T23:55:02Z",
       "expires_at": "2027-01-09T23:54:59Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16468502340,
@@ -225,7 +246,8 @@
       "digest": "sha256:dba2e734729fa05239e571fa4d03c4340e8127707ded0997cc2464b6f8496ebc",
       "created_at": "2026-12-10T23:34:21Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16468086702,
@@ -235,7 +257,8 @@
       "digest": "sha256:492f69816ceee77c5eb3a7f8771783d7873cf9283e75b0b62fc2631709a21d2a",
       "created_at": "2026-12-10T23:32:59Z",
       "expires_at": "2027-01-09T23:32:58Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16468076885,
@@ -245,7 +268,8 @@
       "digest": "sha256:7291052bc6c9c3a24897300f038fd6b36166934be6e1f19995b737f77634e287",
       "created_at": "2026-12-10T23:32:58Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16467503820,
@@ -255,7 +279,8 @@
       "digest": "sha256:bbc0981f2b8a57f25686ebf2ebd66029bf2734e4f345b11630e54d91b80994a8",
       "created_at": "2026-12-10T23:20:05Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16467493976,
@@ -265,7 +290,8 @@
       "digest": "sha256:1453b2945a38de2808ce9e3082d173199a78324c9519b8b288d5effd804a37ae",
       "created_at": "2026-12-10T23:20:09Z",
       "expires_at": "2027-01-09T23:20:06Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16467108346,
@@ -275,7 +301,8 @@
       "digest": "sha256:c60835560641a062dd6152e4d1021fed2cd80fb8c1df818b42c337607e8b606a",
       "created_at": "2026-12-10T23:16:19Z",
       "expires_at": "2027-01-09T23:16:17Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16467083662,
@@ -285,7 +312,8 @@
       "digest": "sha256:214e088be54cbe5ff92be24401663a95f36ce52b7d7946fd9bf86a676533fb5c",
       "created_at": "2026-12-10T23:17:30Z",
       "expires_at": "2027-01-09T23:17:26Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16467008623,
@@ -295,7 +323,8 @@
       "digest": "sha256:b4aadb06d66e74afef7a917866898509ea4e0186332b79cce4150be7a37bc5fb",
       "created_at": "2026-12-10T23:16:16Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16466993783,
@@ -305,7 +334,8 @@
       "digest": "sha256:201c3032953a6f8eaa37857ae395fbb92757e81b33dd600ba825ceda3a7a11cc",
       "created_at": "2026-12-10T23:17:26Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16466698871,
@@ -315,7 +345,8 @@
       "digest": "sha256:36158790e91576c67ac72dda4c6d8880d5fcf3db5cdaa1188ebbded37f47363c",
       "created_at": "2026-12-10T23:21:25Z",
       "expires_at": "2027-01-09T23:21:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16466566722,
@@ -325,7 +356,8 @@
       "digest": "sha256:6a7acfe79fcbde2ff502029c626faebae7ec1bac97348299ef90290a4a4d4db3",
       "created_at": "2026-12-10T23:06:28Z",
       "expires_at": "2027-01-09T23:06:27Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48669030087"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48669030087",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16466559021,
@@ -335,7 +367,8 @@
       "digest": "sha256:402fe361e0ea01e2df7b954c6b69c946bef93a0a6dc2c506759525b83aebea00",
       "created_at": "2026-12-10T23:21:21Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16466273721,
@@ -345,7 +378,8 @@
       "digest": "sha256:3e85060b4589c88e352bbda9de394998c11989999290013fc7b9a2a3d1eadc16",
       "created_at": "2026-12-10T23:17:27Z",
       "expires_at": "2027-01-09T23:17:24Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16466001421,
@@ -355,7 +389,8 @@
       "digest": "sha256:b2b7ffb963883e065e672c7dd4f9329661bf3945f492676d37e9ed57edcbdead",
       "created_at": "2026-12-10T23:02:00Z",
       "expires_at": "2027-01-09T23:01:50Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48668140511"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48668140511",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16465679484,
@@ -365,7 +400,8 @@
       "digest": "sha256:2875156c4a7af624065df064ee07db9b2a4537198420ef5d826fd33d214e2071",
       "created_at": "2026-12-10T23:17:24Z",
       "expires_at": "2027-03-10T23:14:21Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48670394934",
+      "backup_status": "size_and_sha256_verified"
     },
     {
       "id": 16464338644,
@@ -375,7 +411,22 @@
       "digest": "sha256:2e0cbef1e784eaecc83f9f402bf930b9cb438b5555389e304021974523e6763d",
       "created_at": "2026-12-10T22:53:24Z",
       "expires_at": "2027-01-09T22:53:19Z",
-      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48666815899"
+      "run_url": "https://github.com/abdullahkilic-creator/gunes-tezi/actions/runs/48666815899",
+      "backup_status": "size_and_sha256_verified"
     }
-  ]
+  ],
+  "original_snapshot_backup_status": "not_backed_up",
+  "backup_reconciliation": {
+    "date": "2026-12-11",
+    "scope": "Original 37 artifact snapshot only; subsequent artifacts require separate inventory.",
+    "artifact_count": 37,
+    "total_compressed_bytes": 679757936,
+    "complete_archive_sha256_matches": 36,
+    "split_archive_count": 1,
+    "split_parts_sha256_matches": 6,
+    "split_archive_original_digest_matches_manifest": true,
+    "split_archive_reassembly_verified": false,
+    "storage": "Private user-controlled Google Drive archive; access details kept private.",
+    "method": "Drive file metadata size and SHA-256 compared with GitHub snapshot; split part sizes and SHA-256 compared with parts manifest. No deletion of acquisition histories."
+  }
 }
