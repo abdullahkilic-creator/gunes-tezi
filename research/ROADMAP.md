@@ -5,7 +5,7 @@ Geliştirme kopyası: Abdullah Kılıç. Orijinal çalışma: [Tunahan İnci](ht
 | Aşama | Durum | Tamamlanma ölçütü |
 |---|---|---|
 | 0. Bilimsel ve teknik denetim | İlk kaynak kodu incelemesi tamamlandı | Ana site/defter/JSON karşılaştırması; tarayıcı görsel QA ayrı açık |
-| 1. Veri altyapısı | Devam ediyor | 1996–2025 SILSO/OMNI2 kaynakları, SHA-256 manifesti, eksik ölçüm denetimi, kalibre GOES verisinin sağlanması ve aylık karşılaştırma |
+| 1. Veri altyapısı | Kısmen tamamlandı: 43/43 arşiv doğrulandı, GOES katalog karşılaştırması geçti | Standart Parquet okuyucu çapraz kontrolü, olay gruplama, gözlem kapsamı ve tarihsel veri sürümleri; aday veri onayı |
 | 2. Deney protokolü | Taslak | Hedef/ufuk/başlangıç/dönem, referans, metrik ve sızıntı kontrolleri sabitlenir |
 | 3. Patlama tahmini | Pilot 17 doğrulandı, yeni protokol bekleniyor | Doğrulamada karşılaştırma, sapma/evre analizi, kalibre veriyle tekrar üretim |
 | 4. Fırtına tahmini | Bekliyor | Uzun vadeli sayım ve ayrı kısa vadeli olay olasılığı; referans karşılaştırması |
@@ -26,4 +26,4 @@ Geliştirme kopyası: Abdullah Kılıç. Orijinal çalışma: [Tunahan İnci](ht
 - Ana HTML gömülü JSON kullanıyor; laboratuvar ayrı JSON okuyor. Veri hazırlama çıktıları otomatik olarak ana bilimsel sonuçlara yazılmaz.
 
 ## Aşama 1 geçiş kapısı
-[Veri envanteri ve hazırlama](data/README.md) tamamlanmadan geliştirilmiş modelin başarısı ilan edilmez. GitHub Actions aday veri üretir; sonuçlar gözden geçirilene kadar eğitimde kullanılmaz. Kalibre GOES dosyası eksikse 1996–1999 patlamaları boş bırakılır.
+[Veri envanteri ve hazırlama](data/README.md) tamamlanmadan geliştirilmiş modelin başarısı ilan edilmez. GitHub Actions aday veri üretir; sonuçlar gözden geçirilene kadar eğitimde kullanılmaz. Orijinal kalibre GOES dosyası arşivlendi ve [Aşama 16](phase16-original-goes-audit.md) katalog karşılaştırması tamamlandı; mevcut eğitim adayındaki 1996–1999 ayları gözlem kapsamı ve bilimsel onay sağlanana kadar boş bırakılır. [Kritik araştırma kapıları](critical-research-gates.md) geçiş durumunu tanımlar.
