@@ -1,0 +1,33 @@
+name: Research center validation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/research-center.html'
+      - 'docs/research-status.json'
+      - 'docs/index.html'
+      - 'docs/model-lab.html'
+      - 'research/data/artifact-inventory-2026-12-11.json'
+      - 'tests/test_research_center.py'
+      - '.github/workflows/research-center-check.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'research/data/artifact-inventory-2026-12-11.json'
+      - 'tests/test_research_center.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m unittest discover -s tests -p 'test_research_center.py'
+      - name: Check inline JavaScript syntax
+        run: |
+          python -c "from pathlib import Path; import re; p=Path('docs/research-center.html').read_text(); Path('/tmp/research-center.js').write_text(re.search(r'<script>(.*?)</script>', p, re.S).group(1))"
+          node --check /tmp/research-center.js

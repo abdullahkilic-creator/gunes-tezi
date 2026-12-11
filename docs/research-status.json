@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-11",
+  "source_commit": "63b3769da7afeb04652fbf6cdf1a799f953d1949",
+  "scope": "Retrospective research; public aggregate summaries of 16 private archived packages. ZIP CRC checked. Not a new independent test.",
+  "phases": [
+    {
+      "id": 1,
+      "title": "Veri kalitesi ve ortak aylık taslak",
+      "type": "data",
+      "result": "360 ayın katalog sayımları karşılaştırıldı; OMNI saatlik ve günlük takvim denetimleri yapıldı.",
+      "limitation": "Standart Parquet çapraz kontrolü ve gözlem kapsamı açık.",
+      "archive": "quality_phase1_reproduction.zip",
+      "sha256": "2ae039ef86ab3023cb3b0a144837becdee9bc60a7257ef3cdbcb38b81f47cef2",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 2,
+      "title": "CME, ICME ve SEP entegrasyonu",
+      "type": "data",
+      "result": "32/32 teknik kontrol; 43.559 CDAW kaydı ham kaynakla eşleşti.",
+      "limitation": "LASCO raporlarının 184/360 ayı eksik; kataloglar bağımsız olay sayısı olarak birleştirilmez.",
+      "archive": "quality_phase2_reproduction.zip",
+      "sha256": "8d86db1e33cb8fda2ba244ac73f9b4734ef6f7e648f467dcb12063f744fff80e",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 3,
+      "title": "Fiziksel ölçümler ve güneş göstergeleri",
+      "type": "data",
+      "result": "OMNI 1963–2025: 552.264 saat; CATCH: 707 seçilmiş kayıt; aylık fiziksel aday hazırlandı.",
+      "limitation": "Geriye dönük veri, %90 geçerli ölçüm şartı; tarihsel yayımlanma zamanı kanıtlanmadı.",
+      "archive": "quality_phase3_reproduction.zip",
+      "sha256": "9dfb23ba07ed45b676fa251f3f18279271204e086623bb9e9e5d0778c9b37daa",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 4,
+      "title": "Özellik mühendisliği ve zamansal tasarım",
+      "type": "data",
+      "result": "360 × 294 kaynak tablo, hedef başına 21 aday özellik, altı tahmin veri seti.",
+      "limitation": "Bir tam ay ambargo, eğitim özellik listesi; gerçek yayımlanma zamanı henüz doğrulanmadı.",
+      "archive": "quality_phase4_reproduction.zip",
+      "sha256": "8eddfe6693212edd352ef5521d1dd6c560da1c3672511b07f1e3d80ce924f5c5",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 5,
+      "title": "Model geliştirme pilotu",
+      "type": "experiment",
+      "result": "108 öğrenilmiş model uyumu, 57/57 teknik kontrol; altı hedef/ufuk görevi.",
+      "limitation": "Model seçimi doğrulamada; yeni Döngü 25 testi veya operasyonel onay yok.",
+      "archive": "quality_phase5_reproduction.zip",
+      "sha256": "b5ff3b3f7a680e11485752d514c33632e16ab8403a1fa7fee4d1104c9c155f78",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 6,
+      "title": "Zamansal optimizasyon ve belirsizlik",
+      "type": "experiment",
+      "result": "1.204 model uyumu, 276 seçim karşılaştırması, 131/131 teknik kontrol.",
+      "limitation": "12 aylık M+X %80 nominal aralık kapsamı yalnız %44; yıllık kalibrasyon örneklemi küçük.",
+      "archive": "quality_phase6_reproduction.zip",
+      "sha256": "37af7061f87f0328e517844df9eda8f239868407d2773e1e6d1dede25d67e5a8",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 7,
+      "title": "Beş tahmin ufku",
+      "type": "experiment",
+      "result": "1, 3, 6, 9, 12 ay için iki hedef; 3 ve 9 ay deneyleri eklendi.",
+      "limitation": "Bağımsız ufuk tahminlerinde toplamların iç içe olma kuralı bozuldu.",
+      "archive": "quality_phase7_five_horizons.zip",
+      "sha256": "04ffb92eab8599aa70f9233365c0c63e2e78f2d4e3ec7028bdf5416313778f2b",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 8,
+      "title": "Tutarlı aylık yollar ve kaynak denetimi",
+      "type": "experiment",
+      "result": "Ortak denetim başlangıçlarında 25/200 iç içe olma ihlali aylık yol yaklaşımıyla sıfıra indi.",
+      "limitation": "Fırtına başarısı her ufukta artmadı; Dst 2021–2025 geçici, GOES dosya listesi geçerli ölçüm kapsamı değil.",
+      "archive": "quality_phase8_coherent_paths_and_source_audit.zip",
+      "sha256": "86b66f3596463abff94e0588d327b4c60a47215ddd2cae60e64cf77ec1490413",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 9,
+      "title": "Uzun tarihçe ve model kabul koşulları",
+      "type": "experiment",
+      "result": "Ufuk bazlı hata, yanlılık, aralık ve örtüşmeyen kalibrasyon için önceden belirlenmiş eşikler.",
+      "limitation": "Bunlar proje kabul ölçütleri; bilimsel ve operasyonel doğrulama yerine geçmez.",
+      "archive": "quality_phase9_long_history_acceptance.zip",
+      "sha256": "714ac3b2556a81ba2e7280833a8a960b82568bb9d5f9ff35f31f83ed8f7f31a9",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 10,
+      "title": "Tarihsel benzerlikler ve olasılıklar",
+      "type": "experiment",
+      "result": "18 analog aday, 11 referans; 43/43 teknik kontrol ve 9.300 yol denetimi.",
+      "limitation": "9/12 ayda CRPS skill %27,98/%32,26; hiçbir ufuk tüm istatistiksel kapıları geçmedi.",
+      "archive": "quality_phase10_analog_paths.zip",
+      "sha256": "e838eae42a0d27b919887c25f27d452739f43d594e83f0236ff25af941ef71d6",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 11,
+      "title": "Olasılık kalibrasyonu ve Monte Carlo",
+      "type": "experiment",
+      "result": "359/359 teknik, 300/300 dağılım tutarlılığı kontrolü; yıllık denetim MAE 1,317 → 0,605 gün.",
+      "limitation": "Brier skill tüm beş ufukta negatif; tek global kalibrasyon katsayısı dönem duyarlı.",
+      "archive": "quality_phase11_calibration_mc_audit.zip",
+      "sha256": "20217bd2889476f6f593ced9e9b0ccf781748a027ca0a56d32f0695c96af1b37",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 12,
+      "title": "GOES kalibrasyonu ve tarihsel sürümler",
+      "type": "data",
+      "result": "46 teknik kontrol; 12 kaynak hash'i ve 360 aylık katalog sayımı yeniden üretildi.",
+      "limitation": "2024–2026 dosya oluşturma tarihleri tarihsel erişilebilirlik kanıtı değil; kesim duyarlılığı ayrı.",
+      "archive": "quality_phase12_goes_vintage_audit.zip",
+      "sha256": "68216a4fe4961c686ab8d7cc2f7aba051b5e8fc67db45884047071d39c280fec",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 13,
+      "title": "Dinamik güneş durumu ve hurdle modeli",
+      "type": "experiment",
+      "result": "Güneş göstergelerinin tahmini ile fırtına gün sayısı için iki aşamalı keşifsel model.",
+      "limitation": "Literatür sonuçları bizim Dst hedefimiz için başarı kanıtı değil; yeniden kullanılan dönem.",
+      "archive": "quality_phase13_dynamic_proxy_hurdle.zip",
+      "sha256": "b7d69856c716ef1bd2a9e8b32f87aa1d116598b86c881b46a4397123043afac6",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 14,
+      "title": "Uzun tarihsel güneş lekesi modeli",
+      "type": "experiment",
+      "result": "1850 sonrası eğitim geçmişi; 1976–1995 ve 1996–2019 denetimlerinde 3/6/9/12 ay geçici nokta tahmini eşiklerini geçti.",
+      "limitation": "1 ay başarısız; nokta tahmini kalibre olasılık değildir; SILSO geriye dönük sürüm.",
+      "archive": "quality_phase14_solar_history.zip",
+      "sha256": "d19fcb8af534b4823f85b62bc904e26c14a73f628d35fe2020eecf2b610cba21",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 15,
+      "title": "Güneş göstergesi – fırtına bağlantısı",
+      "type": "experiment",
+      "result": "108 başlangıç × iki sabit aday; 884.736 yol, 40/40 teknik kontrol. 12 ay MAE 1,066 gün.",
+      "limitation": "83 başlangıçlı önceki dönemde yıllık MAE 6,468 (referans 2,434); hiçbir aday tüm kapıları geçmedi.",
+      "archive": "quality_phase15_proxy_bridge.zip",
+      "sha256": "e4c7e2c46976371f1ecc8f0f9b546ca77113e7ba7dd3f29c937c4fdd9519d3c9",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    },
+    {
+      "id": 16,
+      "title": "Orijinal GOES olay kataloğu denetimi",
+      "type": "data",
+      "result": "77.789 olay grubu, 360/360 ay, 312/312 eski ay eşleşti; 41/41 teknik kontrol.",
+      "limitation": "4 kaynak sürümü farklı; standart Parquet, geçerli ölçüm kapsamı ve tarihsel erişim onayı açık.",
+      "archive": "quality_phase16_original_goes_audit.zip",
+      "sha256": "66ca11c841c204ced198418bce6fb4ac49f5c1a93d5290e996d0ac100e684d41",
+      "status": "archived_research",
+      "approval": "not_operationally_approved"
+    }
+  ],
+  "inventory": {
+    "count": 43,
+    "verified": 43,
+    "bytes": 727042786,
+    "reassembled": true,
+    "source": "research/data/artifact-inventory-2026-12-11.json"
+  },
+  "gates": [
+    {
+      "name": "Arşiv bütünlüğü",
+      "status": "verified",
+      "detail": "43/43 mevcut araştırma arşivi; bu sonuç veri kalitesini veya ikinci bağımsız yedeği kanıtlamaz."
+    },
+    {
+      "name": "GOES katalog sayımları",
+      "status": "verified",
+      "detail": "360/360 aylık katalog eşleşmesi; sürekli gözlem kapsamı kanıtı değildir."
+    },
+    {
+      "name": "Standart Parquet ve olay gruplama",
+      "status": "open",
+      "detail": "Özel okuyucu denetimi tamamlandı, bağımsız standart okuyucu çapraz kontrolü açık."
+    },
+    {
+      "name": "Gözlem kapsamı ve tarihsel veri sürümleri",
+      "status": "open",
+      "detail": "1996–1999 eğitim adayında 48 ay null; sıfır tespit, tam kapsama anlamına gelmez."
+    },
+    {
+      "name": "Zamansal protokol ve bağımsız test",
+      "status": "open",
+      "detail": "Döngü 25 daha önce incelendi; geçmiş denetimler kör test değildir."
+    },
+    {
+      "name": "Kalibre belirsizlik ve risk modeli",
+      "status": "open",
+      "detail": "Nokta tahmini başarısı yeterli değil; düzgün aralıklar ve olasılık skorları gerekir."
+    }
+  ],
+  "comparison": {
+    "phase": 15,
+    "target": "Sonraki H ayda Dst ≤ −100 nT fırtınalı gün toplamı",
+    "period": "2016–2019 tekrar kullanılan geçmiş denetim",
+    "origins": 25,
+    "metric": "Beklenen gün sayısının MAE'si (gün; düşük daha iyi)",
+    "series": [
+      "Aşama 13",
+      "Sabit referans",
+      "Aşama 15 direct_point"
+    ],
+    "rows": [
+      [
+        1,
+        0.307891,
+        0.12,
+        0.270762
+      ],
+      [
+        3,
+        0.601348,
+        0.61,
+        0.480752
+      ],
+      [
+        6,
+        1.03793,
+        0.78,
+        0.70001
+      ],
+      [
+        9,
+        1.71457,
+        1.09,
+        0.793662
+      ],
+      [
+        12,
+        2.599434,
+        1.4,
+        1.066377
+      ]
+    ],
+    "warning": "Hiçbir aday tüm kabul koşullarını karşılamadı. 2008–2015 döneminde yıllık hata artıyor; bağımsız test değil."
+  }
+}

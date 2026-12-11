@@ -8,7 +8,6 @@ on:
       - 'scripts/run_experiments.py'
       - 'requirements-lab.txt'
       - 'data/tez_verisi.json'
-      - 'docs/**'
       - '.github/workflows/model-lab.yml'
 permissions:
   contents: write
