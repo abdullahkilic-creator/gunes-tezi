@@ -17,3 +17,7 @@ This is an acquisition pass; nothing is merged or trained automatically. A green
 | OMNI2 enrichment | https://omniweb.gsfc.nasa.gov/html/ow_data.html | Extract AE/AL/AU/PCN, magnetic variability, alpha ratio, beta, Mach numbers, proton flux, Lyman-alpha from original 63-year artifact. Do not fetch again. Check every raw annual SHA against original manifest. Proton flux requires flag 6; missing periods remain missing. |
 
 The collector bounds directory traversal to explicit provider listings, avoids bulk raw image duplications and preserves partial acquisitions. Mount Wilson/CfA/IKI may need separate provider access or permission; binary source links not selected in this pass are recorded for review. Raw catalog counts do not establish independent event count, causal availability, or model accuracy. 
+
+## Verified run — 2026-12-11 (v2 extractor)
+
+The v2 extractor was executed end to end against artifact 16466001421: exit 0, 63 years, 552,264 hours, 756 months, annual SHA-256 verified. Field coverage is uneven and is not a uniform product; see [audit verification](../audit-verification-2026-12-11.md#1-omni2-additional-variable-extractor-v2). Proton channels are effectively empty under the current flag-6 policy because no acquired hour carries flag 6, and Lyman-alpha is absent from the 55-column files. Treat both as open decisions before any use of these columns.
