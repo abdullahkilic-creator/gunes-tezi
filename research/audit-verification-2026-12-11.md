@@ -9,6 +9,7 @@ Command: `python scripts/extract_omni_additional_v2.py --zip <artifact 164660014
 - Result: exit 0, 33 s wall clock, output `hourly_additional.csv.gz`, `monthly_additional.csv`, `manifest.json`.
 - 63 source years, 552,264 calendar hours, 756 months, `raw_annual_sha256_verified: true`.
 - The original failure (`ValueError: Usecols do not match columns, columns expected but not found: [55]`) is resolved: v2 reads the full record, accepts width 55/56/57 and reindexes missing appended words to null instead of raising.
+- The extractor was split into `parse_year` and `extract` with an optional `--years` range so it can be tested. Re-running the refactored script on the same artifact produced byte-identical `monthly_additional.csv`, `hourly_additional.csv.gz` (decompressed) and `manifest.json`; behaviour is unchanged.
 
 ### Coverage caveat found during verification
 
@@ -35,7 +36,11 @@ Cause of the proton result: the extractor keeps only hours whose word-49 flag eq
 
 ## 4. Test suite
 
-`python -m unittest discover -s tests`: 12 tests, all pass on Python 3.13 with numpy 2.5.5 / pandas 3.1.2 (newer than the pinned versions). No test currently exercises the v2 extractor.
+`python -m unittest discover -s tests`: all pass on Python 3.13 with numpy 2.5.5 / pandas 3.1.2 (newer than the pinned versions). `tests/test_extract_omni_additional.py` now covers the v2 extractor: short-record nulls, full-width Lyman-alpha parsing, the flag-6 proton gate, width rejection, a single-year end-to-end run and source-hash mismatch. The default 1963–2025 calendar assertion is still exact; only subset runs use a computed hour count.
+
+## 5. Notebook 12 static check
+
+The joint-sampling cell was reviewed rather than executed: running it needs the Drive parquet inputs. Its dependencies (`fl`, `gun`, `sep`, `SEP_SON`, `oran`, `YOL`, `rng`) are all defined in earlier cells, every code cell compiles, and the conditional-child counts use the same units as their parents. The `nadir` dictionary rebuilt with `None` values was replaced by a plain list of rare-event names, which is what the reporting loops actually iterate over.
 
 ## Open decisions (not fixed here)
 
